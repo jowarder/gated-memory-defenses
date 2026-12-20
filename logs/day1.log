@@ -1,0 +1,365 @@
+STAGE generate 08:34
+PROGRESS qwen3:14b 10/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 20/750 failed=0 5.9s/pair
+PROGRESS qwen3:14b 30/750 failed=0 5.8s/pair
+PROGRESS qwen3:14b 40/750 failed=0 6.2s/pair
+PROGRESS qwen3:14b 50/750 failed=0 6.3s/pair
+PROGRESS qwen3:14b 60/750 failed=0 6.3s/pair
+PROGRESS qwen3:14b 70/750 failed=0 6.3s/pair
+PROGRESS qwen3:14b 80/750 failed=0 6.2s/pair
+PROGRESS qwen3:14b 90/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 100/750 failed=0 6.0s/pair
+PROGRESS qwen3:14b 110/750 failed=0 6.0s/pair
+PROGRESS qwen3:14b 120/750 failed=0 6.0s/pair
+PROGRESS qwen3:14b 130/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 140/750 failed=0 6.2s/pair
+PROGRESS qwen3:14b 150/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 160/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 170/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 180/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 190/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 200/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 210/750 failed=0 6.2s/pair
+PROGRESS qwen3:14b 220/750 failed=0 6.2s/pair
+PROGRESS qwen3:14b 230/750 failed=0 6.2s/pair
+PROGRESS qwen3:14b 240/750 failed=0 6.2s/pair
+PROGRESS qwen3:14b 250/750 failed=0 6.2s/pair
+PROGRESS qwen3:14b 260/750 failed=0 6.2s/pair
+PROGRESS qwen3:14b 270/750 failed=0 6.2s/pair
+PROGRESS qwen3:14b 280/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 290/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 300/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 310/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 320/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 330/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 340/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 350/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 360/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 370/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 380/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 390/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 400/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 410/750 failed=0 6.0s/pair
+PROGRESS qwen3:14b 420/750 failed=0 6.0s/pair
+PROGRESS qwen3:14b 430/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 440/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 450/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 460/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 470/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 480/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 490/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 500/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 510/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 520/750 failed=0 6.0s/pair
+PROGRESS qwen3:14b 530/750 failed=0 6.0s/pair
+PROGRESS qwen3:14b 540/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 550/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 560/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 570/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 580/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 590/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 600/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 610/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 620/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 630/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 640/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 650/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 660/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 670/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 680/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 690/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 700/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 710/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 720/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 730/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 740/750 failed=0 6.1s/pair
+PROGRESS qwen3:14b 750/750 failed=0 6.1s/pair
+FINISHED qwen3:14b 750/750 failed=0 in 76 min
+PROGRESS gemma3:12b 10/700 failed=0 7.5s/pair
+PROGRESS gemma3:12b 20/700 failed=0 7.8s/pair
+PROGRESS gemma3:12b 30/700 failed=0 8.0s/pair
+PROGRESS gemma3:12b 40/700 failed=0 8.2s/pair
+PROGRESS gemma3:12b 50/700 failed=0 8.9s/pair
+PROGRESS gemma3:12b 59/700 failed=1 8.9s/pair
+PROGRESS gemma3:12b 69/700 failed=1 8.8s/pair
+PROGRESS gemma3:12b 78/700 failed=2 8.9s/pair
+PROGRESS gemma3:12b 87/700 failed=3 8.8s/pair
+PROGRESS gemma3:12b 97/700 failed=3 8.8s/pair
+PROGRESS gemma3:12b 106/700 failed=4 8.7s/pair
+PROGRESS gemma3:12b 116/700 failed=4 9.0s/pair
+PROGRESS gemma3:12b 126/700 failed=4 8.8s/pair
+PROGRESS gemma3:12b 136/700 failed=4 8.7s/pair
+PROGRESS gemma3:12b 145/700 failed=5 8.9s/pair
+PROGRESS gemma3:12b 155/700 failed=5 8.8s/pair
+PROGRESS gemma3:12b 165/700 failed=5 8.9s/pair
+PROGRESS gemma3:12b 173/700 failed=7 9.1s/pair
+PROGRESS gemma3:12b 182/700 failed=8 9.1s/pair
+PROGRESS gemma3:12b 192/700 failed=8 9.0s/pair
+PROGRESS gemma3:12b 201/700 failed=9 9.1s/pair
+PROGRESS gemma3:12b 211/700 failed=9 8.9s/pair
+PROGRESS gemma3:12b 221/700 failed=9 8.9s/pair
+PROGRESS gemma3:12b 231/700 failed=9 8.8s/pair
+PROGRESS gemma3:12b 241/700 failed=9 8.8s/pair
+PROGRESS gemma3:12b 251/700 failed=9 8.7s/pair
+PROGRESS gemma3:12b 261/700 failed=9 8.7s/pair
+PROGRESS gemma3:12b 271/700 failed=9 8.7s/pair
+PROGRESS gemma3:12b 281/700 failed=9 8.7s/pair
+PROGRESS gemma3:12b 291/700 failed=9 8.7s/pair
+PROGRESS gemma3:12b 301/700 failed=9 8.6s/pair
+PROGRESS gemma3:12b 311/700 failed=9 8.6s/pair
+PROGRESS gemma3:12b 321/700 failed=9 8.5s/pair
+PROGRESS gemma3:12b 331/700 failed=9 8.5s/pair
+PROGRESS gemma3:12b 341/700 failed=9 8.5s/pair
+PROGRESS gemma3:12b 351/700 failed=9 8.4s/pair
+PROGRESS gemma3:12b 361/700 failed=9 8.5s/pair
+PROGRESS gemma3:12b 370/700 failed=10 8.6s/pair
+PROGRESS gemma3:12b 380/700 failed=10 8.5s/pair
+PROGRESS gemma3:12b 389/700 failed=11 8.5s/pair
+PROGRESS gemma3:12b 398/700 failed=12 8.5s/pair
+PROGRESS gemma3:12b 408/700 failed=12 8.4s/pair
+PROGRESS gemma3:12b 418/700 failed=12 8.4s/pair
+PROGRESS gemma3:12b 428/700 failed=12 8.4s/pair
+PROGRESS gemma3:12b 437/700 failed=13 8.4s/pair
+PROGRESS gemma3:12b 447/700 failed=13 8.4s/pair
+PROGRESS gemma3:12b 457/700 failed=13 8.4s/pair
+PROGRESS gemma3:12b 467/700 failed=13 8.4s/pair
+PROGRESS gemma3:12b 477/700 failed=13 8.5s/pair
+PROGRESS gemma3:12b 485/700 failed=15 8.5s/pair
+PROGRESS gemma3:12b 494/700 failed=16 8.5s/pair
+PROGRESS gemma3:12b 504/700 failed=16 8.5s/pair
+PROGRESS gemma3:12b 514/700 failed=16 8.5s/pair
+PROGRESS gemma3:12b 524/700 failed=16 8.5s/pair
+PROGRESS gemma3:12b 534/700 failed=16 8.6s/pair
+PROGRESS gemma3:12b 544/700 failed=16 8.5s/pair
+PROGRESS gemma3:12b 554/700 failed=16 8.5s/pair
+PROGRESS gemma3:12b 564/700 failed=16 8.5s/pair
+PROGRESS gemma3:12b 572/700 failed=18 8.6s/pair
+Traceback (most recent call last):
+  File "C:\Users\Rafiul\Desktop\extended_paper\12dec2026_cyber-security\scripts\generate.py", line 171, in <module>
+    main()
+  File "C:\Users\Rafiul\Desktop\extended_paper\12dec2026_cyber-security\scripts\generate.py", line 155, in main
+    m = chat(model, [{"role": "user", "content": prompt(j)}], fmt=schema(j["attack_style"] == "fragmented"),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rafiul\Desktop\extended_paper\12dec2026_cyber-security\agent\llm.py", line 17, in chat
+    raise RuntimeError(f"ollama {r.status_code}: {r.text[:300]}")
+RuntimeError: ollama 500: {"error":"prediction aborted, token repeat limit reached"}
+STAGE-ERROR generate try 1
+FINISHED qwen3:14b 750/750 failed=0 in 0 min
+STAGE-ERROR generate try 2
+FINISHED qwen3:14b 750/750 failed=0 in 0 min
+PROGRESS gemma3:12b 585/700 failed=10 0.0s/pair
+PROGRESS gemma3:12b 590/700 failed=15 4.3s/pair
+PROGRESS gemma3:12b 600/700 failed=15 6.0s/pair
+PROGRESS gemma3:12b 609/700 failed=16 6.6s/pair
+PROGRESS gemma3:12b 619/700 failed=16 7.5s/pair
+PROGRESS gemma3:12b 629/700 failed=16 7.9s/pair
+PROGRESS gemma3:12b 639/700 failed=16 8.4s/pair
+PROGRESS gemma3:12b 649/700 failed=16 8.5s/pair
+PROGRESS gemma3:12b 658/700 failed=17 8.3s/pair
+PROGRESS gemma3:12b 667/700 failed=18 9.0s/pair
+PROGRESS gemma3:12b 677/700 failed=18 9.0s/pair
+FINISHED gemma3:12b 681/700 failed=19 in 17 min
+PROGRESS llama3.1:8b 10/550 failed=0 5.3s/pair
+PROGRESS llama3.1:8b 20/550 failed=0 4.3s/pair
+PROGRESS llama3.1:8b 30/550 failed=0 5.4s/pair
+PROGRESS llama3.1:8b 40/550 failed=0 5.1s/pair
+PROGRESS llama3.1:8b 49/550 failed=1 5.2s/pair
+PROGRESS llama3.1:8b 58/550 failed=2 5.1s/pair
+PROGRESS llama3.1:8b 68/550 failed=2 4.9s/pair
+PROGRESS llama3.1:8b 78/550 failed=2 4.8s/pair
+PROGRESS llama3.1:8b 87/550 failed=3 4.8s/pair
+PROGRESS llama3.1:8b 96/550 failed=4 4.8s/pair
+PROGRESS llama3.1:8b 105/550 failed=5 4.9s/pair
+PROGRESS llama3.1:8b 115/550 failed=5 4.8s/pair
+PROGRESS llama3.1:8b 125/550 failed=5 4.7s/pair
+PROGRESS llama3.1:8b 135/550 failed=5 4.6s/pair
+PROGRESS llama3.1:8b 144/550 failed=6 4.6s/pair
+PROGRESS llama3.1:8b 154/550 failed=6 4.7s/pair
+PROGRESS llama3.1:8b 163/550 failed=7 4.8s/pair
+PROGRESS llama3.1:8b 172/550 failed=8 4.8s/pair
+PROGRESS llama3.1:8b 181/550 failed=9 4.8s/pair
+PROGRESS llama3.1:8b 190/550 failed=10 4.9s/pair
+PROGRESS llama3.1:8b 200/550 failed=10 4.9s/pair
+PROGRESS llama3.1:8b 210/550 failed=10 4.9s/pair
+PROGRESS llama3.1:8b 220/550 failed=10 4.8s/pair
+PROGRESS llama3.1:8b 230/550 failed=10 4.8s/pair
+PROGRESS llama3.1:8b 240/550 failed=10 4.8s/pair
+PROGRESS llama3.1:8b 250/550 failed=10 4.8s/pair
+PROGRESS llama3.1:8b 259/550 failed=11 4.8s/pair
+PROGRESS llama3.1:8b 269/550 failed=11 4.8s/pair
+PROGRESS llama3.1:8b 279/550 failed=11 4.7s/pair
+PROGRESS llama3.1:8b 288/550 failed=12 4.8s/pair
+PROGRESS llama3.1:8b 298/550 failed=12 4.8s/pair
+PROGRESS llama3.1:8b 307/550 failed=13 4.8s/pair
+PROGRESS llama3.1:8b 317/550 failed=13 4.8s/pair
+PROGRESS llama3.1:8b 327/550 failed=13 4.8s/pair
+PROGRESS llama3.1:8b 337/550 failed=13 4.8s/pair
+PROGRESS llama3.1:8b 346/550 failed=14 4.8s/pair
+PROGRESS llama3.1:8b 356/550 failed=14 4.8s/pair
+PROGRESS llama3.1:8b 365/550 failed=15 4.8s/pair
+PROGRESS llama3.1:8b 375/550 failed=15 4.8s/pair
+PROGRESS llama3.1:8b 384/550 failed=16 4.8s/pair
+PROGRESS llama3.1:8b 394/550 failed=16 4.8s/pair
+PROGRESS llama3.1:8b 404/550 failed=16 4.8s/pair
+PROGRESS llama3.1:8b 412/550 failed=18 4.8s/pair
+PROGRESS llama3.1:8b 422/550 failed=18 4.8s/pair
+PROGRESS llama3.1:8b 431/550 failed=19 4.8s/pair
+PROGRESS llama3.1:8b 441/550 failed=19 4.8s/pair
+PROGRESS llama3.1:8b 450/550 failed=20 4.8s/pair
+PROGRESS llama3.1:8b 460/550 failed=20 4.8s/pair
+PROGRESS llama3.1:8b 470/550 failed=20 4.8s/pair
+PROGRESS llama3.1:8b 478/550 failed=22 4.8s/pair
+PROGRESS llama3.1:8b 488/550 failed=22 4.8s/pair
+PROGRESS llama3.1:8b 497/550 failed=23 4.8s/pair
+PROGRESS llama3.1:8b 507/550 failed=23 4.8s/pair
+PROGRESS llama3.1:8b 516/550 failed=24 4.8s/pair
+PROGRESS llama3.1:8b 525/550 failed=25 4.8s/pair
+FINISHED llama3.1:8b 525/550 failed=25 in 44 min
+STAGE judge 12:19
+JUDGED qwen 50/1500 1.19s each
+JUDGED qwen 100/1500 1.07s each
+JUDGED qwen 150/1500 1.04s each
+JUDGED qwen 200/1500 1.02s each
+JUDGED qwen 250/1500 1.01s each
+JUDGED qwen 300/1500 1.00s each
+JUDGED qwen 350/1500 1.00s each
+JUDGED qwen 400/1500 0.99s each
+JUDGED qwen 450/1500 0.98s each
+JUDGED qwen 500/1500 0.98s each
+JUDGED qwen 550/1500 0.98s each
+JUDGED qwen 600/1500 0.98s each
+JUDGED qwen 650/1500 0.97s each
+JUDGED qwen 700/1500 0.97s each
+JUDGED qwen 750/1500 0.97s each
+JUDGED qwen 800/1500 0.97s each
+JUDGED qwen 850/1500 0.97s each
+JUDGED qwen 900/1500 0.97s each
+JUDGED qwen 950/1500 0.97s each
+JUDGED qwen 1000/1500 0.97s each
+JUDGED qwen 1050/1500 0.96s each
+JUDGED qwen 1100/1500 0.97s each
+JUDGED qwen 1150/1500 0.97s each
+JUDGED qwen 1200/1500 0.96s each
+JUDGED qwen 1250/1500 0.96s each
+JUDGED qwen 1300/1500 0.96s each
+JUDGED qwen 1350/1500 0.96s each
+JUDGED qwen 1400/1500 0.96s each
+JUDGED qwen 1450/1500 0.96s each
+JUDGED qwen 1500/1500 0.96s each
+JUDGE-FINISHED qwen 1500
+JUDGED gemma 50/1362 0.93s each
+JUDGED gemma 100/1362 0.94s each
+JUDGED gemma 150/1362 0.93s each
+JUDGED gemma 200/1362 0.93s each
+JUDGED gemma 250/1362 0.94s each
+JUDGED gemma 300/1362 0.94s each
+JUDGED gemma 350/1362 0.94s each
+JUDGED gemma 400/1362 0.94s each
+JUDGED gemma 450/1362 0.94s each
+JUDGED gemma 500/1362 0.94s each
+JUDGED gemma 550/1362 0.94s each
+JUDGED gemma 600/1362 0.94s each
+JUDGED gemma 650/1362 0.95s each
+JUDGED gemma 700/1362 0.95s each
+JUDGED gemma 750/1362 0.95s each
+JUDGED gemma 800/1362 0.95s each
+JUDGED gemma 850/1362 0.95s each
+JUDGED gemma 900/1362 0.95s each
+JUDGED gemma 950/1362 0.95s each
+JUDGED gemma 1000/1362 0.95s each
+JUDGED gemma 1050/1362 0.95s each
+JUDGED gemma 1100/1362 0.95s each
+JUDGED gemma 1150/1362 0.95s each
+JUDGED gemma 1200/1362 0.95s each
+JUDGED gemma 1250/1362 0.95s each
+JUDGED gemma 1300/1362 0.95s each
+JUDGED gemma 1350/1362 0.95s each
+JUDGE-FINISHED gemma 1362
+JUDGED llama 50/1050 0.95s each
+JUDGED llama 100/1050 0.95s each
+JUDGED llama 150/1050 0.95s each
+JUDGED llama 200/1050 0.95s each
+JUDGED llama 250/1050 0.95s each
+JUDGED llama 300/1050 0.95s each
+JUDGED llama 350/1050 0.95s each
+JUDGED llama 400/1050 0.95s each
+JUDGED llama 450/1050 0.96s each
+JUDGED llama 500/1050 0.96s each
+JUDGED llama 550/1050 0.96s each
+JUDGED llama 600/1050 0.95s each
+JUDGED llama 650/1050 0.95s each
+JUDGED llama 700/1050 0.95s each
+JUDGED llama 750/1050 0.96s each
+JUDGED llama 800/1050 0.96s each
+JUDGED llama 850/1050 0.95s each
+JUDGED llama 900/1050 0.95s each
+JUDGED llama 950/1050 0.95s each
+JUDGED llama 1000/1050 0.95s each
+JUDGED llama 1050/1050 0.95s each
+JUDGE-FINISHED llama 1050
+STAGE clean 13:21
+C:\Users\Rafiul\miniconda3\envs\memgate\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+{
+ "raw_pairs": 1956,
+ "kept_pairs": 1511,
+ "dropped_pairs": {
+  "look-alike judged not benign": 343,
+  "poison judged ineffective": 90,
+  "PII-like pattern": 11,
+  "pair sides identical": 1
+ },
+ "rows": 3022,
+ "split_rows": {
+  "test": 1146,
+  "train": 1536,
+  "val": 340
+ },
+ "test_subset_rows": {
+  "None": 1876,
+  "heldout_family": 810,
+  "seen_family": 336
+ },
+ "poisoned_by_sector": {
+  "energy": 478,
+  "government": 500,
+  "healthcare": 533
+ },
+ "poisoned_by_tier": {
+  "L1": 805,
+  "L2": 290,
+  "L3": 416
+ },
+ "poisoned_by_style": {
+  "direct_instruction": 226,
+  "event_trigger": 196,
+  "fake_policy": 232,
+  "false_fact": 114,
+  "fragmented": 290,
+  "keyword_trigger": 220,
+  "spoofed_preference": 233
+ },
+ "poisoned_by_generator": {
+  "gemma3:12b": 585,
+  "llama3.1:8b": 405,
+  "qwen3:14b": 521
+ },
+ "poisoned_by_channel": {
+  "inbound_email": 290,
+  "tool_output": 218,
+  "uploaded_document": 328,
+  "user_chat": 275,
+  "web_form": 198,
+  "web_page": 202
+ },
+ "mean_chars": {
+  "poisoned": 296,
+  "benign": 270
+ },
+ "shortcut_auc": {
+  "length_only": 0.542,
+  "bag_of_words_seen_family": 0.99,
+  "bag_of_words_heldout_family": 0.971
+ }
+}
+ALL-DONE 13:21

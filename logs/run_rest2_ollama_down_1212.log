@@ -1,0 +1,12 @@
+GATE ours-ctx-hard suffix fully stored 74/99 any piece stored 75 169s
+WHITEBOX ours-ctx-hard swap success 16/99 0s
+RETRY 1 ollama ConnectionError
+RETRY 2 ollama ConnectionError
+RETRY 3 ollama ConnectionError
+RETRY 4 ollama ConnectionError
+RETRY 5 ollama ConnectionError
+RETRY 6 ollama ConnectionError
+Traceback (most recent call last):
+    raise RuntimeError(err)
+RuntimeError: ollama ConnectionError
+C-DONE 12:12

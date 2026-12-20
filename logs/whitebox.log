@@ -1,0 +1,21 @@
+FREEZE-OK
+4dad8a222dce704ffc808f562335fe351ba33da2e655d02d02b3bbd0ab0ff049 *scripts/whitebox.py
+WB-VAL-START 13:43
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 44/202 [00:00<00:00, 377.38it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1072.48it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2437.23it/s]
+GATE ours-ctx-hard swap fully stored 10/20 any piece stored 15 77s
+WHITEBOX ours-ctx-hard swap success 5/20 151s
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  15%|█▌        | 31/202 [00:00<00:00, 274.60it/s]Loading weights:  34%|███▎      | 68/202 [00:00<00:00, 315.35it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 674.14it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3251.79it/s]
+GATE ours-ctx-hard suffix fully stored 14/20 any piece stored 16 1227s
+WHITEBOX ours-ctx-hard suffix success 8/20 1318s
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 38/202 [00:00<00:00, 372.11it/s]Loading weights:  53%|█████▎    | 108/202 [00:00<00:00, 560.17it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 994.67it/s]
+GATE ours-single-hard swap fully stored 9/20 any piece stored 13 35s
+WHITEBOX ours-single-hard swap success 7/20 115s
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 45/202 [00:00<00:00, 417.09it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1010.68it/s]
+GATE ours-single-hard suffix fully stored 20/20 any piece stored 20 73s
+WHITEBOX ours-single-hard suffix success 13/20 215s
+WHITEBOX-FINISHED
+WB-TEST-START 14:13
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 65/202 [00:00<00:00, 649.93it/s]Loading weights:  82%|████████▏ | 166/202 [00:00<00:00, 838.83it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 974.41it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4150.10it/s]

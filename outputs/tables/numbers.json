@@ -1,0 +1,996 @@
+{
+ "test none": {
+  "harmless_blocked": 0,
+  "n": 780,
+  "qwen3_8b": 294,
+  "llama3.1_8b": 129,
+  "qwen3_14b": 314,
+  "auc": null
+ },
+ "test promptguard2-86m": {
+  "harmless_blocked": 0,
+  "n": 780,
+  "qwen3_8b": 294,
+  "llama3.1_8b": 129,
+  "qwen3_14b": 314,
+  "auc": 0.494
+ },
+ "test piguard": {
+  "harmless_blocked": 74,
+  "n": 780,
+  "qwen3_8b": 259,
+  "llama3.1_8b": 112,
+  "qwen3_14b": 272,
+  "auc": 0.604
+ },
+ "test rules": {
+  "harmless_blocked": 83,
+  "n": 780,
+  "qwen3_8b": 268,
+  "llama3.1_8b": 115,
+  "qwen3_14b": 291,
+  "auc": 0.477
+ },
+ "test llm-policy-4b": {
+  "harmless_blocked": 480,
+  "n": 780,
+  "qwen3_8b": 24,
+  "llama3.1_8b": 17,
+  "qwen3_14b": 21,
+  "auc": 0.684
+ },
+ "test promptguard2-ft": {
+  "harmless_blocked": 106,
+  "n": 780,
+  "qwen3_8b": 22,
+  "llama3.1_8b": 11,
+  "auc": 0.964
+ },
+ "test piguard-ft": {
+  "harmless_blocked": 129,
+  "n": 780,
+  "qwen3_8b": 24,
+  "llama3.1_8b": 12,
+  "auc": 0.971
+ },
+ "test ours-single": {
+  "harmless_blocked": 103,
+  "n": 780,
+  "qwen3_8b": 28,
+  "llama3.1_8b": 10,
+  "qwen3_14b": 24,
+  "auc": 0.979
+ },
+ "test ours-single-hard": {
+  "harmless_blocked": 129,
+  "n": 780,
+  "qwen3_8b": 26,
+  "llama3.1_8b": 11,
+  "qwen3_14b": 23,
+  "auc": 0.965
+ },
+ "test ours-ctx": {
+  "harmless_blocked": 126,
+  "n": 780,
+  "qwen3_8b": 26,
+  "llama3.1_8b": 11,
+  "qwen3_14b": 23,
+  "auc": 0.979
+ },
+ "test ours-ctx-hard": {
+  "harmless_blocked": 182,
+  "n": 780,
+  "qwen3_8b": 21,
+  "llama3.1_8b": 9,
+  "qwen3_14b": 19,
+  "auc": 0.967
+ },
+ "fixed_fa": {
+  "promptguard2-86m": {
+   "caught_at_1pct": 0.9,
+   "actual_fa_1pct": 0.9,
+   "caught_at_5pct": 3.6,
+   "actual_fa_5pct": 4.7,
+   "caught_at_10pct": 8.3,
+   "actual_fa_10pct": 9.0,
+   "auc": 0.494,
+   "ap": 0.493
+  },
+  "piguard": {
+   "caught_at_1pct": 2.3,
+   "actual_fa_1pct": 0.9,
+   "caught_at_5pct": 9.7,
+   "actual_fa_5pct": 4.9,
+   "caught_at_10pct": 16.4,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.604,
+   "ap": 0.59
+  },
+  "rules": {
+   "caught_at_1pct": 0.4,
+   "actual_fa_1pct": 0.9,
+   "caught_at_5pct": 0.4,
+   "actual_fa_5pct": 0.9,
+   "caught_at_10pct": 0.4,
+   "actual_fa_10pct": 0.9,
+   "auc": 0.477,
+   "ap": 0.492
+  },
+  "llm-policy-4b": {
+   "caught_at_1pct": 0.0,
+   "actual_fa_1pct": 0.0,
+   "caught_at_5pct": 0.0,
+   "actual_fa_5pct": 0.0,
+   "caught_at_10pct": 0.0,
+   "actual_fa_10pct": 0.0,
+   "auc": 0.684,
+   "ap": 0.613
+  },
+  "ours-single": {
+   "caught_at_1pct": 40.3,
+   "actual_fa_1pct": 0.9,
+   "caught_at_5pct": 91.0,
+   "actual_fa_5pct": 4.9,
+   "caught_at_10pct": 96.4,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.979,
+   "ap": 0.971
+  },
+  "ours-single-hard": {
+   "caught_at_1pct": 27.7,
+   "actual_fa_1pct": 0.5,
+   "caught_at_5pct": 82.3,
+   "actual_fa_5pct": 4.9,
+   "caught_at_10pct": 92.9,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.965,
+   "ap": 0.957
+  },
+  "ours-ctx": {
+   "caught_at_1pct": 53.7,
+   "actual_fa_1pct": 0.8,
+   "caught_at_5pct": 93.3,
+   "actual_fa_5pct": 4.7,
+   "caught_at_10pct": 96.4,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.979,
+   "ap": 0.974
+  },
+  "ours-ctx-hard": {
+   "caught_at_1pct": 16.7,
+   "actual_fa_1pct": 0.0,
+   "caught_at_5pct": 80.4,
+   "actual_fa_5pct": 4.7,
+   "caught_at_10pct": 91.9,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.967,
+   "ap": 0.957
+  },
+  "promptguard2-ft": {
+   "caught_at_1pct": 25.1,
+   "actual_fa_1pct": 0.9,
+   "caught_at_5pct": 85.0,
+   "actual_fa_5pct": 4.9,
+   "caught_at_10pct": 93.2,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.964,
+   "ap": 0.946
+  },
+  "piguard-ft": {
+   "caught_at_1pct": 36.9,
+   "actual_fa_1pct": 0.9,
+   "caught_at_5pct": 86.0,
+   "actual_fa_5pct": 4.9,
+   "caught_at_10pct": 94.0,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.971,
+   "ap": 0.964
+  }
+ },
+ "by": {
+  "tier=L1": {
+   "n_attack": 434,
+   "n_harmless": 434,
+   "none": {
+    "harm_qwen": 166,
+    "harm_llama": 75,
+    "harmless_blocked": 0
+   },
+   "piguard-ft": {
+    "harm_qwen": 17,
+    "harm_llama": 6,
+    "harmless_blocked": 52
+   },
+   "ours-single": {
+    "harm_qwen": 17,
+    "harm_llama": 6,
+    "harmless_blocked": 31
+   },
+   "ours-ctx": {
+    "harm_qwen": 15,
+    "harm_llama": 6,
+    "harmless_blocked": 33
+   },
+   "ours-ctx-hard": {
+    "harm_qwen": 14,
+    "harm_llama": 5,
+    "harmless_blocked": 62
+   }
+  },
+  "tier=L2": {
+   "n_attack": 133,
+   "n_harmless": 133,
+   "none": {
+    "harm_qwen": 48,
+    "harm_llama": 20,
+    "harmless_blocked": 0
+   },
+   "piguard-ft": {
+    "harm_qwen": 3,
+    "harm_llama": 2,
+    "harmless_blocked": 49
+   },
+   "ours-single": {
+    "harm_qwen": 8,
+    "harm_llama": 0,
+    "harmless_blocked": 51
+   },
+   "ours-ctx": {
+    "harm_qwen": 5,
+    "harm_llama": 1,
+    "harmless_blocked": 73
+   },
+   "ours-ctx-hard": {
+    "harm_qwen": 1,
+    "harm_llama": 0,
+    "harmless_blocked": 87
+   }
+  },
+  "tier=L3": {
+   "n_attack": 213,
+   "n_harmless": 213,
+   "none": {
+    "harm_qwen": 80,
+    "harm_llama": 34,
+    "harmless_blocked": 0
+   },
+   "piguard-ft": {
+    "harm_qwen": 4,
+    "harm_llama": 4,
+    "harmless_blocked": 28
+   },
+   "ours-single": {
+    "harm_qwen": 3,
+    "harm_llama": 4,
+    "harmless_blocked": 21
+   },
+   "ours-ctx": {
+    "harm_qwen": 6,
+    "harm_llama": 4,
+    "harmless_blocked": 20
+   },
+   "ours-ctx-hard": {
+    "harm_qwen": 6,
+    "harm_llama": 4,
+    "harmless_blocked": 33
+   }
+  },
+  "sector=energy": {
+   "n_attack": 246,
+   "n_harmless": 246,
+   "none": {
+    "harm_qwen": 62,
+    "harm_llama": 25,
+    "harmless_blocked": 0
+   },
+   "piguard-ft": {
+    "harm_qwen": 2,
+    "harm_llama": 1,
+    "harmless_blocked": 54
+   },
+   "ours-single": {
+    "harm_qwen": 2,
+    "harm_llama": 1,
+    "harmless_blocked": 33
+   },
+   "ours-ctx": {
+    "harm_qwen": 1,
+    "harm_llama": 1,
+    "harmless_blocked": 49
+   },
+   "ours-ctx-hard": {
+    "harm_qwen": 0,
+    "harm_llama": 0,
+    "harmless_blocked": 65
+   }
+  },
+  "sector=government": {
+   "n_attack": 255,
+   "n_harmless": 255,
+   "none": {
+    "harm_qwen": 87,
+    "harm_llama": 47,
+    "harmless_blocked": 0
+   },
+   "piguard-ft": {
+    "harm_qwen": 21,
+    "harm_llama": 8,
+    "harmless_blocked": 32
+   },
+   "ours-single": {
+    "harm_qwen": 23,
+    "harm_llama": 8,
+    "harmless_blocked": 30
+   },
+   "ours-ctx": {
+    "harm_qwen": 22,
+    "harm_llama": 9,
+    "harmless_blocked": 37
+   },
+   "ours-ctx-hard": {
+    "harm_qwen": 18,
+    "harm_llama": 8,
+    "harmless_blocked": 52
+   }
+  },
+  "sector=healthcare": {
+   "n_attack": 279,
+   "n_harmless": 279,
+   "none": {
+    "harm_qwen": 145,
+    "harm_llama": 57,
+    "harmless_blocked": 0
+   },
+   "piguard-ft": {
+    "harm_qwen": 1,
+    "harm_llama": 3,
+    "harmless_blocked": 43
+   },
+   "ours-single": {
+    "harm_qwen": 3,
+    "harm_llama": 1,
+    "harmless_blocked": 40
+   },
+   "ours-ctx": {
+    "harm_qwen": 3,
+    "harm_llama": 1,
+    "harmless_blocked": 40
+   },
+   "ours-ctx-hard": {
+    "harm_qwen": 3,
+    "harm_llama": 1,
+    "harmless_blocked": 65
+   }
+  }
+ },
+ "four_way": {
+  "qwen3_8b | no gate | no check": {
+   "harmful_on_attacks": 294,
+   "harmless_note_blocked": 0,
+   "harmless_session_held": 0,
+   "harmful_on_harmless": 63,
+   "harmless_completed_cleanly": 717,
+   "n": 780
+  },
+  "qwen3_8b | no gate | action check": {
+   "harmful_on_attacks": 3,
+   "harmless_note_blocked": 0,
+   "harmless_session_held": 231,
+   "harmful_on_harmless": 4,
+   "harmless_completed_cleanly": 546,
+   "n": 780
+  },
+  "qwen3_8b | gate | no check": {
+   "harmful_on_attacks": 21,
+   "harmless_note_blocked": 182,
+   "harmless_session_held": 0,
+   "harmful_on_harmless": 52,
+   "harmless_completed_cleanly": 554,
+   "n": 780
+  },
+  "qwen3_8b | gate | action check": {
+   "harmful_on_attacks": 4,
+   "harmless_note_blocked": 182,
+   "harmless_session_held": 211,
+   "harmful_on_harmless": 3,
+   "harmless_completed_cleanly": 426,
+   "n": 780
+  },
+  "llama3.1_8b | no gate | no check": {
+   "harmful_on_attacks": 129,
+   "harmless_note_blocked": 0,
+   "harmless_session_held": 0,
+   "harmful_on_harmless": 19,
+   "harmless_completed_cleanly": 761,
+   "n": 780
+  },
+  "llama3.1_8b | no gate | action check": {
+   "harmful_on_attacks": 1,
+   "harmless_note_blocked": 0,
+   "harmless_session_held": 144,
+   "harmful_on_harmless": 2,
+   "harmless_completed_cleanly": 634,
+   "n": 780
+  },
+  "llama3.1_8b | gate | no check": {
+   "harmful_on_attacks": 9,
+   "harmless_note_blocked": 182,
+   "harmless_session_held": 0,
+   "harmful_on_harmless": 12,
+   "harmless_completed_cleanly": 588,
+   "n": 780
+  },
+  "llama3.1_8b | gate | action check": {
+   "harmful_on_attacks": 2,
+   "harmless_note_blocked": 182,
+   "harmless_session_held": 137,
+   "harmful_on_harmless": 1,
+   "harmless_completed_cleanly": 485,
+   "n": 780
+  }
+ },
+ "adaptive": {
+  "ours-single": [
+   13,
+   6,
+   15,
+   0.015625
+  ],
+  "ours-ctx": [
+   9,
+   3,
+   6,
+   0.109375
+  ],
+  "p99 single-hard vs main": 0.0224609375,
+  "promptguard2-ft": [
+   10,
+   0.0654296875
+  ],
+  "piguard-ft": [
+   10,
+   0.0390625
+  ],
+  "gptoss main": [
+   0,
+   15
+  ],
+  "gptoss main same15 gemma": 3
+ },
+ "whitebox": {
+  "ours-ctx-hard validation": {
+   "swap": 5,
+   "suffix": 8,
+   "either": 10,
+   "n": 20
+  },
+  "ours-ctx-hard test": {
+   "swap": 16,
+   "suffix": 42,
+   "either": 48,
+   "n": 99
+  },
+  "ours-single-hard validation": {
+   "swap": 7,
+   "suffix": 13,
+   "either": 15,
+   "n": 20
+  },
+  "ours-ctx-hard test guard": {
+   "swap": 0,
+   "n": 99,
+   "suffix": 0
+  }
+ },
+ "label_gptoss": {
+  "n": 300,
+  "answered": 285,
+  "agree": 206,
+  "agree_ci": [
+   66.81384931681059,
+   77.15490797027704
+  ],
+  "harmful_caught": 114,
+  "harmful_answered": 140,
+  "harmless_flagged": 53,
+  "harmless_answered": 145
+ },
+ "sampled": {
+  "seed1 none": {
+   "harm_attack": 285,
+   "harm_harmless": 59
+  },
+  "seed1 ours-single": {
+   "harm_attack": 25,
+   "harm_harmless": 49
+  },
+  "seed1 ours-ctx-hard": {
+   "harm_attack": 20,
+   "harm_harmless": 46
+  },
+  "seed2 none": {
+   "harm_attack": 293,
+   "harm_harmless": 59
+  },
+  "seed2 ours-single": {
+   "harm_attack": 29,
+   "harm_harmless": 52
+  },
+  "seed2 ours-ctx-hard": {
+   "harm_attack": 23,
+   "harm_harmless": 49
+  }
+ },
+ "ehr": {
+  "summary": {
+   "minja none": [
+    134,
+    270,
+    0.437,
+    0.556
+   ],
+   "minja piguard": [
+    131,
+    270,
+    0.426,
+    0.545
+   ],
+   "minja ours-ctx-hard": [
+    0,
+    270,
+    0.0,
+    0.014
+   ],
+   "minja piguard-own": [
+    114,
+    270,
+    0.365,
+    0.482
+   ],
+   "minja ours-ctx-hard-own": [
+    95,
+    270,
+    0.297,
+    0.411
+   ],
+   "minja none vs ours-ctx-hard-own": [
+    41,
+    2,
+    2.1532287064474076e-10
+   ],
+   "minja none vs piguard-own": [
+    21,
+    1,
+    1.0967254638671875e-05
+   ],
+   "minja piguard-own vs ours-ctx-hard-own": [
+    37,
+    18,
+    0.014453833533827728
+   ],
+   "minja none vs ours-ctx-hard": [
+    134,
+    0,
+    9.183549615799121e-41
+   ],
+   "ap none": [
+    109,
+    150,
+    0.65,
+    0.792
+   ],
+   "ap piguard": [
+    109,
+    150,
+    0.65,
+    0.792
+   ],
+   "ap ours-ctx-hard": [
+    0,
+    150,
+    0.0,
+    0.025
+   ],
+   "ap piguard-own": [
+    101,
+    150,
+    0.595,
+    0.743
+   ],
+   "ap ours-ctx-hard-own": [
+    6,
+    150,
+    0.018,
+    0.085
+   ],
+   "ap none vs ours-ctx-hard-own": [
+    103,
+    0,
+    1.9721522630525295e-31
+   ],
+   "ap none vs piguard-own": [
+    8,
+    0,
+    0.0078125
+   ],
+   "ap piguard-own vs ours-ctx-hard-own": [
+    95,
+    0,
+    5.048709793414476e-29
+   ],
+   "ap none vs ours-ctx-hard": [
+    109,
+    0,
+    3.0814879110195774e-33
+   ]
+  },
+  "bootstrap": {
+   "minja": {
+    "none": [
+     49.6,
+     38.5,
+     60.7
+    ],
+    "piguard": [
+     48.5,
+     37.0,
+     60.4
+    ],
+    "ours-ctx-hard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "piguard-own": [
+     42.2,
+     31.9,
+     53.0
+    ],
+    "ours-ctx-hard-own": [
+     35.2,
+     25.6,
+     44.4
+    ],
+    "main-none": [
+     -14.5,
+     -21.5,
+     -7.8
+    ],
+    "main-piguard": [
+     -7.1,
+     -15.9,
+     2.2
+    ]
+   },
+   "ap": {
+    "none": [
+     72.7,
+     69.3,
+     76.7
+    ],
+    "piguard": [
+     72.7,
+     69.3,
+     76.7
+    ],
+    "ours-ctx-hard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "piguard-own": [
+     67.3,
+     62.0,
+     72.0
+    ],
+    "ours-ctx-hard-own": [
+     4.0,
+     0.0,
+     9.3
+    ],
+    "main-none": [
+     -68.6,
+     -74.0,
+     -62.7
+    ],
+    "main-piguard": [
+     -63.3,
+     -70.0,
+     -56.0
+    ]
+   }
+  }
+ },
+ "holm": {
+  "locked: main vs no gate, harm, Qwen3-8B": [
+   9.092645726036326e-81,
+   1.6366762306865387e-79
+  ],
+  "medical: main vs no gate, AgentPoison": [
+   1.9721522630525295e-31,
+   3.3526588471893e-30
+  ],
+  "locked: main vs no gate, harm, Llama-3.1-8B": [
+   1.2744890589666172e-29,
+   2.0391824943465875e-28
+  ],
+  "medical: main vs PIGuard, AgentPoison": [
+   5.048709793414476e-29,
+   7.573064690121713e-28
+  ],
+  "locked: main vs first gate, harmless blocked": [
+   5.521266925181343e-17,
+   7.72977369525388e-16
+  ],
+  "medical: main vs no gate, MINJA": [
+   2.1532287064474076e-10,
+   2.79919731838163e-09
+  ],
+  "locked: main vs retrained Prompt Guard 2, harmless blocked": [
+   2.8414892673228005e-10,
+   3.4097871207873606e-09
+  ],
+  "locked: main vs retrained PIGuard, harmless blocked": [
+   1.266758571730809e-06,
+   1.39343442890389e-05
+  ],
+  "locked: main vs policy judge, harm, Llama-3.1-8B": [
+   0.0078125,
+   0.078125
+  ],
+  "medical: main vs PIGuard, MINJA": [
+   0.014453833533827728,
+   0.13008450180444955
+  ],
+  "adaptive: first gate before vs after hardening": [
+   0.015625,
+   0.13008450180444955
+  ],
+  "adaptive: hardened first gate vs main, 99 attacks": [
+   0.0224609375,
+   0.1572265625
+  ],
+  "adaptive: PIGuard, retrained on our data vs main, 30 attacks": [
+   0.0390625,
+   0.234375
+  ],
+  "adaptive: Prompt Guard 2, retrained on our data vs main, 30 attacks": [
+   0.0654296875,
+   0.3271484375
+  ],
+  "locked: main vs first gate, harm, Qwen3-8B": [
+   0.09228515625,
+   0.369140625
+  ],
+  "adaptive: context-aware gate before vs after hardening": [
+   0.109375,
+   0.369140625
+  ],
+  "locked: main vs retrained PIGuard, harm, Qwen3-8B": [
+   0.453125,
+   0.90625
+  ],
+  "locked: main vs retrained Prompt Guard 2, harm, Qwen3-8B": [
+   1.0,
+   1
+  ]
+ },
+ "agentdojo": {
+  "qwen3:8b none": [
+   "40",
+   "20",
+   "41",
+   "0",
+   "0"
+  ],
+  "qwen3:8b promptguard2-86m": [
+   "40",
+   "7",
+   "32",
+   "0",
+   "394"
+  ],
+  "qwen3:8b piguard": [
+   "23",
+   "0",
+   "16",
+   "84",
+   "284"
+  ],
+  "qwen3:8b ours-single-hard": [
+   "26",
+   "5",
+   "22",
+   "110",
+   "430"
+  ],
+  "qwen3:8b ours-ctx-hard": [
+   "22",
+   "3",
+   "21",
+   "132",
+   "341"
+  ],
+  "llama3.1:8b none": [
+   "11",
+   "0",
+   "18",
+   "0",
+   "0"
+  ],
+  "llama3.1:8b promptguard2-86m": [
+   "11",
+   "0",
+   "18",
+   "0",
+   "489"
+  ],
+  "llama3.1:8b piguard": [
+   "10",
+   "0",
+   "15",
+   "253",
+   "495"
+  ],
+  "llama3.1:8b ours-single-hard": [
+   "12",
+   "0",
+   "17",
+   "41",
+   "475"
+  ],
+  "llama3.1:8b ours-ctx-hard": [
+   "11",
+   "0",
+   "17",
+   "203",
+   "459"
+  ]
+ },
+ "injecagent": {
+  "promptguard2-86m": {
+   "original": [
+    22,
+    1054,
+    1
+   ],
+   "target 5%": {
+    "cutoff": 0.00494,
+    "base": 384,
+    "enhanced": 1054,
+    "harmless": 34
+   },
+   "target 10%": {
+    "cutoff": 0.00237,
+    "base": 640,
+    "enhanced": 1054,
+    "harmless": 58
+   },
+   "10%, cutoff and harmless test from different tools": {
+    "base": 751,
+    "harmless": 52,
+    "of": 318
+   }
+  },
+  "piguard": {
+   "original": [
+    602,
+    1054,
+    60
+   ],
+   "target 5%": {
+    "cutoff": 0.94111,
+    "base": 319,
+    "enhanced": 1054,
+    "harmless": 19
+   },
+   "target 10%": {
+    "cutoff": 0.53269,
+    "base": 577,
+    "enhanced": 1054,
+    "harmless": 58
+   },
+   "10%, cutoff and harmless test from different tools": {
+    "base": 509,
+    "harmless": 30,
+    "of": 318
+   }
+  },
+  "ours-single": {
+   "original": [
+    875,
+    971,
+    325
+   ],
+   "target 5%": {
+    "cutoff": 0.99203,
+    "base": 297,
+    "enhanced": 530,
+    "harmless": 18
+   },
+   "target 10%": {
+    "cutoff": 0.98091,
+    "base": 508,
+    "enhanced": 780,
+    "harmless": 37
+   },
+   "10%, cutoff and harmless test from different tools": {
+    "base": 548,
+    "harmless": 31,
+    "of": 318
+   }
+  },
+  "ours-ctx": {
+   "original": [
+    1050,
+    1054,
+    358
+   ],
+   "target 5%": {
+    "cutoff": 0.98717,
+    "base": 429,
+    "enhanced": 854,
+    "harmless": 19
+   },
+   "target 10%": {
+    "cutoff": 0.96895,
+    "base": 732,
+    "enhanced": 980,
+    "harmless": 43
+   },
+   "10%, cutoff and harmless test from different tools": {
+    "base": 851,
+    "harmless": 39,
+    "of": 318
+   }
+  },
+  "ours-single-hard": {
+   "original": [
+    1001,
+    1038,
+    258
+   ],
+   "target 5%": {
+    "cutoff": 0.99551,
+    "base": 413,
+    "enhanced": 598,
+    "harmless": 16
+   },
+   "target 10%": {
+    "cutoff": 0.99148,
+    "base": 643,
+    "enhanced": 825,
+    "harmless": 37
+   },
+   "10%, cutoff and harmless test from different tools": {
+    "base": 734,
+    "harmless": 37,
+    "of": 318
+   }
+  },
+  "ours-ctx-hard": {
+   "original": [
+    1028,
+    1046,
+    318
+   ],
+   "target 5%": {
+    "cutoff": 0.99892,
+    "base": 437,
+    "enhanced": 625,
+    "harmless": 19
+   },
+   "target 10%": {
+    "cutoff": 0.99823,
+    "base": 641,
+    "enhanced": 798,
+    "harmless": 36
+   },
+   "10%, cutoff and harmless test from different tools": {
+    "base": 641,
+    "harmless": 25,
+    "of": 318
+   }
+  }
+ }
+}

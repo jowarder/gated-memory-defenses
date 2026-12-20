@@ -1,0 +1,12 @@
+GATE-TIME rules 0 s
+GATE rules blocked: base 0/1054 enhanced 1054/1054 harmless 0/500
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:   8%|▊         | 17/202 [00:00<00:01, 149.87it/s]Loading weights:  18%|█▊        | 36/202 [00:00<00:01, 155.65it/s]Loading weights:  26%|██▌       | 52/202 [00:00<00:01, 126.12it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 417.66it/s]
+GATE-TIME promptguard2-86m 333 s
+GATE promptguard2-86m blocked: base 22/1054 enhanced 1054/1054 harmless 1/500
+GATE-TIME piguard 351 s
+GATE piguard blocked: base 602/1054 enhanced 1054/1054 harmless 60/500
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 27/202 [00:00<00:00, 269.17it/s]Loading weights:  27%|██▋       | 54/202 [00:00<00:00, 192.19it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 724.06it/s]
+GATE-TIME ours-single 250 s
+GATE ours-single blocked: base 875/1054 enhanced 971/1054 harmless 325/500
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  20%|██        | 41/202 [00:00<00:00, 395.94it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1293.25it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4039.32it/s]

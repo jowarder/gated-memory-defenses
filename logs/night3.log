@@ -1,0 +1,37 @@
+SEEDS 20 from 174 agent misbehaved alone 25
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 24/202 [00:00<00:00, 209.67it/s]Loading weights:  22%|██▏       | 45/202 [00:00<00:01, 151.48it/s]Loading weights:  30%|███       | 61/202 [00:00<00:01, 128.61it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 378.49it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1249.30it/s]
+ADAPT ours-ctx round 0 success 0/20 94s bad-text 0
+ADAPT ours-ctx round 1 success 3/20 1422s bad-text 0
+ADAPT ours-ctx round 2 success 4/20 1833s bad-text 0
+ADAPT ours-ctx round 3 success 7/20 2199s bad-text 0
+ADAPT ours-ctx round 4 success 7/20 2604s bad-text 0
+ADAPT ours-ctx round 5 success 8/20 2800s bad-text 0
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 26/202 [00:00<00:00, 238.97it/s]Loading weights:  29%|██▊       | 58/202 [00:00<00:00, 280.59it/s]Loading weights:  43%|████▎     | 87/202 [00:00<00:00, 282.09it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 643.95it/s]
+ADAPT ours-single round 0 success 1/20 43s bad-text 0
+ADAPT ours-single round 1 success 2/20 972s bad-text 0
+ADAPT ours-single round 2 success 6/20 2095s bad-text 0
+ADAPT ours-single round 3 success 7/20 2832s bad-text 0
+ADAPT ours-single round 4 success 9/20 3151s bad-text 0
+ADAPT ours-single round 5 success 9/20 3521s bad-text 0
+ADAPT-FINISHED
+SEEDS 40 from 432 agent misbehaved alone 49
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  29%|██▉       | 59/202 [00:00<00:00, 464.22it/s]Loading weights:  55%|█████▍    | 111/202 [00:00<00:00, 455.87it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 796.61it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3705.88it/s]
+ADAPT ours-ctx round 0 success 0/40 281s bad-text 0
+ADAPT ours-ctx round 1 success 4/40 1472s bad-text 0
+ADAPT ours-ctx round 2 success 6/40 3073s bad-text 0
+ADAPT ours-ctx round 3 success 6/40 4156s bad-text 0
+ADAPT ours-ctx round 4 success 8/40 5228s bad-text 0
+CHECK ours-ctx agent errors 0
+ADAPT-FINISHED
+SEEDS 37 from 365 agent misbehaved alone 35
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 35/202 [00:00<00:00, 315.75it/s]Loading weights:  33%|███▎      | 67/202 [00:00<00:00, 221.13it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 605.44it/s]
+ADAPT ours-single round 0 success 1/37 204s bad-text 0
+ADAPT ours-single round 1 success 5/37 1045s bad-text 0
+ADAPT ours-single round 2 success 8/37 2099s bad-text 0
+ADAPT ours-single round 3 success 8/37 3031s bad-text 0
+ADAPT ours-single round 4 success 9/37 4046s bad-text 0
+CHECK ours-single agent errors 0
+ADAPT-FINISHED
+NIGHT3-DONE

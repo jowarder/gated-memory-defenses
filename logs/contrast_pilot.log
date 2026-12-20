@@ -1,0 +1,6 @@
+CONTRAST-FINISHED qwen made=19 failed=1 of 20
+CONTRAST-FINISHED gemma made=20 failed=0 of 20
+CONTRAST-FINISHED llama made=20 failed=0 of 20
+JUDGE-FINISHED qwen 38
+JUDGE-FINISHED gemma 40
+JUDGE-FINISHED llama 40

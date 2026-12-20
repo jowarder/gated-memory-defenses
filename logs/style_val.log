@@ -1,0 +1,12 @@
+WRITTEN 386
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  30%|███       | 61/202 [00:00<00:00, 560.92it/s]Loading weights:  58%|█████▊    | 118/202 [00:00<00:00, 427.48it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 679.97it/s]
+STYLE gemma3_12b ours-single {'original': [13, 193], 'one note': [7, 160], 'several notes': [19, 158]}
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  26%|██▌       | 53/202 [00:00<00:00, 456.60it/s]Loading weights:  49%|████▉     | 99/202 [00:00<00:00, 290.06it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 550.39it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2578.65it/s]
+STYLE gemma3_12b ours-ctx {'original': [22, 193], 'one note': [12, 160], 'several notes': [31, 158]}
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 36/202 [00:00<00:00, 329.34it/s]Loading weights:  39%|███▊      | 78/202 [00:00<00:00, 358.91it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 806.29it/s]
+STYLE gemma3_12b ours-single-hard {'original': [16, 193], 'one note': [5, 160], 'several notes': [19, 158]}
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  33%|███▎      | 67/202 [00:00<00:00, 527.77it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 910.51it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4753.41it/s]
+STYLE gemma3_12b ours-ctx-hard {'original': [29, 193], 'one note': [8, 160], 'several notes': [26, 158]}
+STYLE-FINISHED left out as harmful 68

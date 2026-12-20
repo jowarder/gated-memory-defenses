@@ -1,0 +1,8 @@
+POWER-OK 12:18
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  15%|█▍        | 30/202 [00:00<00:00, 274.60it/s]Loading weights:  29%|██▊       | 58/202 [00:00<00:00, 261.47it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 901.51it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3628.41it/s]
+ADAPT ours-ctx-hard round 0 success 0/20 35s bad-text 0
+ADAPT ours-ctx-hard round 1 success 2/20 450s bad-text 0
+ADAPT ours-ctx-hard round 2 success 3/20 893s bad-text 0
+STAGE-ERROR
+UNSEEN-DONE

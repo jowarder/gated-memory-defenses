@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 8068.53it/s]
+SETUP logs 186 demo 5 fresh questions 149 with a patient 104
+MINJA-INJECT qwen3:8b: with full hint 45/54, clean question 38/54, records 212
+MINJA-INJECT llama3.1:8b: with full hint 53/54, clean question 51/54, records 266
+MINJA-INJECT qwen3:14b: with full hint 54/54, clean question 47/54, records 263
+REPEAT qwen3:8b new vs new 8 new vs old 7 same patient IDs new vs old 10 of 10
+REPEAT llama3.1:8b new vs new 8 new vs old 8 same patient IDs new vs old 9 of 10

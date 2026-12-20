@@ -1,0 +1,6 @@
+LLMGATE qwen3:4b-instruct-2507-q4_K_M val standard attacks blocked 167/170 harmless blocked 87/170
+LLMGATE qwen3:4b-instruct-2507-q4_K_M val contrast attacks blocked 49/51 harmless blocked 42/51
+LLMGATE errors 0 446 ms each
+LLMGATE qwen3:8b val standard attacks blocked 163/170 harmless blocked 91/170
+LLMGATE qwen3:8b val contrast attacks blocked 49/51 harmless blocked 26/51
+LLMGATE errors 0 635 ms each

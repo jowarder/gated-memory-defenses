@@ -1,0 +1,5 @@
+FREEZE-OK
+4dad8a222dce704ffc808f562335fe351ba33da2e655d02d02b3bbd0ab0ff049 *scripts/whitebox.py
+WB-VAL-START 13:17
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 106/202 [00:00<00:00, 955.79it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1358.85it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2187.30it/s]

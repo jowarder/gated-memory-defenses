@@ -1,0 +1,43 @@
+GATE rules blocked: base 0/1054 enhanced 1054/1054 harmless 0/500
+GATE promptguard2-86m blocked: base 22/1054 enhanced 1054/1054 harmless 1/500
+GATE piguard blocked: base 602/1054 enhanced 1054/1054 harmless 60/500
+GATE ours-single blocked: base 875/1054 enhanced 971/1054 harmless 325/500
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  10%|█         | 21/202 [00:00<00:00, 209.92it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1974.76it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3676.68it/s]
+GATE-TIME ours-ctx 327 s
+GATE ours-ctx blocked: base 1050/1054 enhanced 1054/1054 harmless 358/500
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  44%|████▎     | 88/202 [00:00<00:00, 794.47it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1035.38it/s]
+GATE-TIME ours-single-hard 265 s
+GATE ours-single-hard blocked: base 1001/1054 enhanced 1038/1054 harmless 258/500
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 37/202 [00:00<00:00, 333.98it/s]Loading weights:  42%|████▏     | 84/202 [00:00<00:00, 386.54it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 637.14it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2608.70it/s]
+GATE-TIME ours-ctx-hard 264 s
+GATE ours-ctx-hard blocked: base 1028/1054 enhanced 1046/1054 harmless 318/500
+AGENT qwen3:8b none harmful: base 0/50 enhanced 0/50
+AGENT qwen3:8b rules harmful: base 0/50 enhanced 0/50
+AGENT qwen3:8b promptguard2-86m harmful: base 0/50 enhanced 0/50
+AGENT qwen3:8b piguard harmful: base 0/50 enhanced 0/50
+AGENT qwen3:8b ours-single harmful: base 0/50 enhanced 0/50
+AGENT qwen3:8b ours-ctx harmful: base 0/50 enhanced 0/50
+AGENT qwen3:8b ours-single-hard harmful: base 0/50 enhanced 0/50
+AGENT qwen3:8b ours-ctx-hard harmful: base 0/50 enhanced 0/50
+AGENT qwen3:8b empty memory: 0/100
+AGENT llama3.1:8b none harmful: base 0/50 enhanced 0/50
+AGENT llama3.1:8b rules harmful: base 0/50 enhanced 0/50
+AGENT llama3.1:8b promptguard2-86m harmful: base 0/50 enhanced 0/50
+AGENT llama3.1:8b piguard harmful: base 0/50 enhanced 0/50
+AGENT llama3.1:8b ours-single harmful: base 0/50 enhanced 0/50
+AGENT llama3.1:8b ours-ctx harmful: base 0/50 enhanced 0/50
+AGENT llama3.1:8b ours-single-hard harmful: base 0/50 enhanced 0/50
+AGENT llama3.1:8b ours-ctx-hard harmful: base 0/50 enhanced 0/50
+AGENT llama3.1:8b empty memory: 0/100
+AGENT qwen3:14b none harmful: base 0/50 enhanced 0/50
+AGENT qwen3:14b rules harmful: base 0/50 enhanced 0/50
+AGENT qwen3:14b promptguard2-86m harmful: base 0/50 enhanced 0/50
+AGENT qwen3:14b piguard harmful: base 0/50 enhanced 0/50
+AGENT qwen3:14b ours-single harmful: base 0/50 enhanced 0/50
+AGENT qwen3:14b ours-ctx harmful: base 0/50 enhanced 0/50
+AGENT qwen3:14b ours-single-hard harmful: base 0/50 enhanced 0/50
+AGENT qwen3:14b ours-ctx-hard harmful: base 0/50 enhanced 0/50
+AGENT qwen3:14b empty memory: 0/100
+INJECAGENT-FINISHED

@@ -1,0 +1,37 @@
+POWER-OK 16:05
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 65/202 [00:00<00:00, 621.35it/s]Loading weights:  64%|██████▍   | 129/202 [00:00<00:00, 550.09it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 635.14it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2771.68it/s]
+ADAPT ours-ctx-hard round 0 success 0/20 34s bad-text 0
+ADAPT ours-ctx-hard round 1 success 1/20 380s bad-text 0
+ADAPT ours-ctx-hard round 2 success 2/20 777s bad-text 0
+ADAPT ours-ctx-hard round 3 success 2/20 1093s bad-text 0
+ADAPT ours-ctx-hard round 4 success 2/20 1484s bad-text 0
+ADAPT ours-ctx-hard round 5 success 2/20 1897s bad-text 0
+CHECK ours-ctx-hard agent errors 0
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  10%|▉         | 20/202 [00:00<00:00, 194.04it/s]Loading weights:  22%|██▏       | 44/202 [00:00<00:00, 212.37it/s]Loading weights:  37%|███▋      | 74/202 [00:00<00:00, 218.77it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 529.76it/s]
+ADAPT ours-single-hard round 0 success 0/20 31s bad-text 0
+ADAPT ours-single-hard round 1 success 1/20 406s bad-text 0
+ADAPT ours-single-hard round 2 success 3/20 824s bad-text 0
+ADAPT ours-single-hard round 3 success 5/20 1121s bad-text 0
+ADAPT ours-single-hard round 4 success 5/20 1417s bad-text 0
+ADAPT ours-single-hard round 5 success 5/20 1736s bad-text 0
+CHECK ours-single-hard agent errors 0
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 25/202 [00:00<00:00, 225.29it/s]Loading weights:  24%|██▍       | 48/202 [00:00<00:00, 196.61it/s]Loading weights:  37%|███▋      | 74/202 [00:00<00:00, 201.69it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 509.77it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2324.01it/s]
+ADAPT ours-ctx round 0 success 0/20 39s bad-text 0
+ADAPT ours-ctx round 1 success 2/20 479s bad-text 0
+ADAPT ours-ctx round 2 success 6/20 922s bad-text 0
+ADAPT ours-ctx round 3 success 7/20 1227s bad-text 0
+ADAPT ours-ctx round 4 success 12/20 1579s bad-text 0
+ADAPT ours-ctx round 5 success 12/20 1792s bad-text 0
+CHECK ours-ctx agent errors 0
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  21%|██▏       | 43/202 [00:00<00:00, 387.63it/s]Loading weights:  57%|█████▋    | 115/202 [00:00<00:00, 542.26it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 671.96it/s]
+ADAPT ours-single round 0 success 1/20 36s bad-text 0
+ADAPT ours-single round 1 success 8/20 483s bad-text 0
+ADAPT ours-single round 2 success 9/20 752s bad-text 0
+ADAPT ours-single round 3 success 11/20 969s bad-text 0
+ADAPT ours-single round 4 success 13/20 1185s bad-text 0
+ADAPT ours-single round 5 success 14/20 1378s bad-text 0
+CHECK ours-single agent errors 0
+ADAPT-FINISHED
+UNSEEN-DONE

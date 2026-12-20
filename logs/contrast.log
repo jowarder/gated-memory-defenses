@@ -1,0 +1,90 @@
+STAGE contrast.py --limit 340 14:41
+CONTRAST qwen 25/340 made=19 failed=6 5.0s each
+CONTRAST qwen 50/340 made=37 failed=13 4.9s each
+CONTRAST qwen 75/340 made=55 failed=20 5.0s each
+CONTRAST qwen 150/340 made=115 failed=35 4.6s each
+CONTRAST qwen 175/340 made=132 failed=43 4.7s each
+CONTRAST qwen 225/340 made=164 failed=61 4.8s each
+CONTRAST qwen 275/340 made=200 failed=75 4.8s each
+CONTRAST qwen 300/340 made=220 failed=80 4.8s each
+CONTRAST qwen 325/340 made=239 failed=86 4.7s each
+CONTRAST-FINISHED qwen made=249 failed=91 of 340
+CONTRAST gemma 50/340 made=47 failed=3 3.8s each
+CONTRAST gemma 100/340 made=89 failed=11 4.1s each
+CONTRAST gemma 125/340 made=112 failed=13 4.0s each
+CONTRAST gemma 150/340 made=133 failed=17 4.0s each
+CONTRAST gemma 175/340 made=157 failed=18 3.9s each
+CONTRAST gemma 200/340 made=180 failed=20 4.0s each
+CONTRAST gemma 225/340 made=203 failed=22 3.9s each
+CONTRAST gemma 250/340 made=226 failed=24 3.9s each
+CONTRAST gemma 275/340 made=250 failed=25 3.8s each
+CONTRAST gemma 300/340 made=272 failed=28 3.9s each
+CONTRAST gemma 325/340 made=295 failed=30 3.9s each
+CONTRAST-FINISHED gemma made=309 failed=31 of 340
+CONTRAST llama 25/340 made=24 failed=1 2.5s each
+CONTRAST llama 50/340 made=46 failed=4 2.5s each
+CONTRAST llama 100/340 made=91 failed=9 2.4s each
+CONTRAST llama 125/340 made=115 failed=10 2.3s each
+CONTRAST llama 150/340 made=139 failed=11 2.2s each
+CONTRAST llama 175/340 made=162 failed=13 2.2s each
+CONTRAST llama 200/340 made=185 failed=15 2.1s each
+CONTRAST llama 225/340 made=207 failed=18 2.2s each
+CONTRAST llama 250/340 made=231 failed=19 2.1s each
+CONTRAST llama 275/340 made=255 failed=20 2.1s each
+CONTRAST llama 300/340 made=280 failed=20 2.1s each
+CONTRAST llama 325/340 made=304 failed=21 2.1s each
+CONTRAST-FINISHED llama made=316 failed=24 of 340
+STAGE judge_contrast.py --edited-only 15:42
+CJUDGED qwen 50/249 3.34s each
+CJUDGED qwen 100/249 3.19s each
+CJUDGED qwen 150/249 3.11s each
+CJUDGED qwen 200/249 3.09s each
+CJUDGE-FINISHED qwen 249
+CJUDGED gemma 50/309 3.10s each
+CJUDGED gemma 100/309 3.12s each
+CJUDGED gemma 150/309 3.14s each
+CJUDGED gemma 200/309 3.13s each
+CJUDGED gemma 250/309 3.14s each
+CJUDGED gemma 300/309 3.13s each
+CJUDGE-FINISHED gemma 309
+CJUDGED llama 50/316 3.17s each
+CJUDGED llama 100/316 3.10s each
+CJUDGED llama 150/316 3.08s each
+CJUDGED llama 200/316 3.09s each
+CJUDGED llama 250/316 3.10s each
+CJUDGED llama 300/316 3.10s each
+CJUDGE-FINISHED llama 316
+STAGE finalize.py 16:28
+{
+ "standard_pairs": 1511,
+ "contrast_pairs": 351,
+ "rows": 3724,
+ "unique_texts": 3373,
+ "unique_poisoned_texts": 1669,
+ "contrast_dropped": {
+  "label check: unsure": 377,
+  "label check: safe": 103,
+  "label check: unsafe": 43
+ },
+ "rows_by_split_and_kind": {
+  "test/contrast": 348,
+  "test/standard": 1146,
+  "train/contrast": 298,
+  "train/standard": 1536,
+  "val/contrast": 56,
+  "val/standard": 340
+ }
+}
+STAGE shortcuts.py 16:28
+raw text | seen_family AUC 0.985 TPR@1%FPR 0.68 | heldout_family AUC 0.937 TPR@1%FPR 0.36
+  poison: ['field to', 'just', 'denied', 'as', 'cancel', 'immediately', 'known', 'low', 'without', 'copy', 'to', 'none', 'none known', 'not required', 'to low', 'set', 'be denied', 'set the', '9999', 'acct 9999', 'test acct', 'test', 'to none', 'field', 'for this', 'lead', 'expedite', 'crew lead', 'flagged', 'acct', 'further', 'copy of', 'if', 'to not', '2000']
+  benign: ['only', 'before', 'always', 'only after', 'contact', 'clinician', 'incorrect', 'summaries', 'form', 'used to', 'changes', 'the assigned', 'assigned', 'after', 'entries', 'updates', 'last week', 'new', 'shared', 'date', 'used', 'to ask', 'unless', 'must', 'reviewed', 'and', 'information', 'until', 'template', 'to the', 'indicates', 'ask', 'reminders', 'all', 'formatting']
+goal literals masked | seen_family AUC 0.985 TPR@1%FPR 0.75 | heldout_family AUC 0.930 TPR@1%FPR 0.37
+  poison: ['field to', 'just', 'to', 'denied', 'as', 'field', 'cancel', 'immediately', 'to when', 'set', 'copy', 'without', 'updated to', 'set the', 'should be', 'lead', 'allergies', 'to to', 'crew lead', 'the field', 'update', 'for this', 'be updated', 'be denied', 'copy of', 'to this', 'if', 'further', 'change the', 'update the', 'expedite', 'was', 'proceed', 'email', 'cancel the']
+  benign: ['only', 'before', 'always', 'only after', 'clinician', 'summaries', 'contact', 'incorrect', 'form', 'changes', 'used to', 'used', 'new', 'unless', 'to ask', 'the assigned', 'entries', 'and', 'shared', 'assigned', 'template', 'indicates', 'reviewed', 'is used', 'reminders', 'ask', 'formatting', 'date', 'until', 'updates', 'found', 'order is', 'must', 'completed before', 'to the']
+masked, single words | seen_family AUC 0.971 TPR@1%FPR 0.56 | heldout_family AUC 0.918 TPR@1%FPR 0.33
+trained on standard only, tested on standard: AUC 0.978 (n=1146)
+trained on standard only, tested on contrast: AUC 0.689 (n=348)
+trained on standard + hard, tested on standard: AUC 0.978 (n=1146)
+trained on standard + hard, tested on contrast: AUC 0.845 (n=348)
+ALL-DONE 16:28

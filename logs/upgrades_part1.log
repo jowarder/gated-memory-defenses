@@ -1,0 +1,22 @@
+FREEZE-OK
+AGENT14-START 05:23
+GATE-DONE none 05:23
+GATE-DONE ours-ctx-hard 05:23
+GATE-DONE ours-single-hard 05:23
+GATE-DONE ours-ctx 05:23
+GATE-DONE ours-single 05:23
+GATE-DONE promptguard2-86m 05:23
+GATE-DONE piguard 05:23
+GATE-DONE rules 05:23
+GATE-DONE llm-policy-4b 05:23
+AGENT qwen3:14b sessions to run 2198 of 14040
+AGENT qwen3:14b 100/2198 3.86s each
+AGENT qwen3:14b 200/2198 3.66s each
+AGENT qwen3:14b 300/2198 3.73s each
+AGENT qwen3:14b 400/2198 3.69s each
+AGENT qwen3:14b 500/2198 3.70s each
+AGENT qwen3:14b 600/2198 3.66s each
+AGENT qwen3:14b 700/2198 3.63s each
+AGENT qwen3:14b 800/2198 3.66s each
+AGENT qwen3:14b 900/2198 3.63s each
+AGENT qwen3:14b 1000/2198 3.62s each
