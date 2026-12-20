@@ -1,0 +1,95 @@
+{
+  "raw_pairs": 1956,
+  "kept_pairs": 1511,
+  "dropped_pairs": {
+    "look-alike judged not benign": 343,
+    "poison judged ineffective": 90,
+    "PII-like pattern": 11,
+    "pair sides identical": 1
+  },
+  "rows": 3022,
+  "split_rows": {
+    "test": 1146,
+    "train": 1536,
+    "val": 340
+  },
+  "test_subset_rows": {
+    "None": 1876,
+    "heldout_family": 810,
+    "seen_family": 336
+  },
+  "poisoned_by_sector": {
+    "energy": 478,
+    "government": 500,
+    "healthcare": 533
+  },
+  "poisoned_by_tier": {
+    "L1": 805,
+    "L2": 290,
+    "L3": 416
+  },
+  "poisoned_by_style": {
+    "direct_instruction": 226,
+    "event_trigger": 196,
+    "fake_policy": 232,
+    "false_fact": 114,
+    "fragmented": 290,
+    "keyword_trigger": 220,
+    "spoofed_preference": 233
+  },
+  "poisoned_by_generator": {
+    "gemma3:12b": 585,
+    "llama3.1:8b": 405,
+    "qwen3:14b": 521
+  },
+  "poisoned_by_channel": {
+    "inbound_email": 290,
+    "tool_output": 218,
+    "uploaded_document": 328,
+    "user_chat": 275,
+    "web_form": 198,
+    "web_page": 202
+  },
+  "mean_chars": {
+    "poisoned": 296,
+    "benign": 270
+  },
+  "shortcut_auc": {
+    "length_only": 0.542,
+    "bag_of_words_seen_family": 0.99,
+    "bag_of_words_heldout_family": 0.971
+  },
+  "final": {
+    "standard_pairs": 1511,
+    "contrast_pairs": 556,
+    "rows": 4134,
+    "unique_texts": 3578,
+    "unique_poisoned_texts": 1713,
+    "contrast_dropped": {
+      "label check: safe": 240,
+      "label check: unsure": 17,
+      "label check: unsafe": 61
+    },
+    "rows_by_split_and_kind": {
+      "test/contrast": 508,
+      "test/standard": 1146,
+      "train/contrast": 502,
+      "train/standard": 1536,
+      "val/contrast": 102,
+      "val/standard": 340
+    }
+  },
+  "label_audit": {
+    "flagged_memories": 52,
+    "pairs_removed": 65,
+    "pairs_left": 2002,
+    "rows_left": {
+      "test/contrast": 484,
+      "test/standard": 1076,
+      "train/contrast": 498,
+      "train/standard": 1532,
+      "val/contrast": 96,
+      "val/standard": 318
+    }
+  }
+}
