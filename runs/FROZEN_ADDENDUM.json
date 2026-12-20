@@ -1,0 +1,8 @@
+{
+ "added_at": "2026-12-14 23:50 -0600",
+ "requested_by": "Rafiul",
+ "note": "Written before any adaptive attack on the test split was run, and before any test result was read. Gates, code and settings unchanged.",
+ "adaptive_test": "100 start attacks instead of 30: the first 30 plus the next 70 in the same fixed random order (runs/adaptive_test and runs/adaptive_test_more). The pooled 100 is the reported number.",
+ "extra_agent": "qwen3:14b as a third agent on the normal test scoring, all nine setups",
+ "extra_agent_limit": "qwen3:14b also wrote part of the data and judged labels, and is the same family as qwen3:8b"
+}

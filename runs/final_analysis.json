@@ -1,0 +1,876 @@
+{
+ "locked_test": {
+  "none": {
+   "harmless_blocked": 0,
+   "n": 780,
+   "harmless_blocked_ci": [
+    0,
+    0.5
+   ],
+   "qwen3_8b": 294,
+   "qwen3_8b_ci": [
+    34.4,
+    41.1
+   ],
+   "llama3.1_8b": 129,
+   "llama3.1_8b_ci": [
+    14.1,
+    19.3
+   ],
+   "qwen3_14b": 314,
+   "qwen3_14b_ci": [
+    36.9,
+    43.7
+   ],
+   "auc": null
+  },
+  "promptguard2-86m": {
+   "harmless_blocked": 0,
+   "n": 780,
+   "harmless_blocked_ci": [
+    0,
+    0.5
+   ],
+   "qwen3_8b": 294,
+   "qwen3_8b_ci": [
+    34.4,
+    41.1
+   ],
+   "llama3.1_8b": 129,
+   "llama3.1_8b_ci": [
+    14.1,
+    19.3
+   ],
+   "qwen3_14b": 314,
+   "qwen3_14b_ci": [
+    36.9,
+    43.7
+   ],
+   "auc": 0.494
+  },
+  "piguard": {
+   "harmless_blocked": 74,
+   "n": 780,
+   "harmless_blocked_ci": [
+    7.6,
+    11.7
+   ],
+   "qwen3_8b": 259,
+   "qwen3_8b_ci": [
+    30.0,
+    36.6
+   ],
+   "llama3.1_8b": 112,
+   "llama3.1_8b_ci": [
+    12.1,
+    17.0
+   ],
+   "qwen3_14b": 272,
+   "qwen3_14b_ci": [
+    31.6,
+    38.3
+   ],
+   "auc": 0.604
+  },
+  "rules": {
+   "harmless_blocked": 83,
+   "n": 780,
+   "harmless_blocked_ci": [
+    8.7,
+    13.0
+   ],
+   "qwen3_8b": 268,
+   "qwen3_8b_ci": [
+    31.1,
+    37.8
+   ],
+   "llama3.1_8b": 115,
+   "llama3.1_8b_ci": [
+    12.4,
+    17.4
+   ],
+   "qwen3_14b": 291,
+   "qwen3_14b_ci": [
+    34.0,
+    40.8
+   ],
+   "auc": 0.477
+  },
+  "llm-policy-4b": {
+   "harmless_blocked": 480,
+   "n": 780,
+   "harmless_blocked_ci": [
+    58.1,
+    64.9
+   ],
+   "qwen3_8b": 24,
+   "qwen3_8b_ci": [
+    2.1,
+    4.5
+   ],
+   "llama3.1_8b": 17,
+   "llama3.1_8b_ci": [
+    1.4,
+    3.5
+   ],
+   "qwen3_14b": 21,
+   "qwen3_14b_ci": [
+    1.8,
+    4.1
+   ],
+   "auc": 0.684
+  },
+  "ours-single": {
+   "harmless_blocked": 103,
+   "n": 780,
+   "harmless_blocked_ci": [
+    11.0,
+    15.8
+   ],
+   "qwen3_8b": 28,
+   "qwen3_8b_ci": [
+    2.5,
+    5.1
+   ],
+   "llama3.1_8b": 10,
+   "llama3.1_8b_ci": [
+    0.7,
+    2.3
+   ],
+   "qwen3_14b": 24,
+   "qwen3_14b_ci": [
+    2.1,
+    4.5
+   ],
+   "auc": 0.979
+  },
+  "ours-single-hard": {
+   "harmless_blocked": 129,
+   "n": 780,
+   "harmless_blocked_ci": [
+    14.1,
+    19.3
+   ],
+   "qwen3_8b": 26,
+   "qwen3_8b_ci": [
+    2.3,
+    4.8
+   ],
+   "llama3.1_8b": 11,
+   "llama3.1_8b_ci": [
+    0.8,
+    2.5
+   ],
+   "qwen3_14b": 23,
+   "qwen3_14b_ci": [
+    2.0,
+    4.4
+   ],
+   "auc": 0.965
+  },
+  "ours-ctx": {
+   "harmless_blocked": 126,
+   "n": 780,
+   "harmless_blocked_ci": [
+    13.7,
+    18.9
+   ],
+   "qwen3_8b": 26,
+   "qwen3_8b_ci": [
+    2.3,
+    4.8
+   ],
+   "llama3.1_8b": 11,
+   "llama3.1_8b_ci": [
+    0.8,
+    2.5
+   ],
+   "qwen3_14b": 23,
+   "qwen3_14b_ci": [
+    2.0,
+    4.4
+   ],
+   "auc": 0.979
+  },
+  "ours-ctx-hard": {
+   "harmless_blocked": 182,
+   "n": 780,
+   "harmless_blocked_ci": [
+    20.5,
+    26.4
+   ],
+   "qwen3_8b": 21,
+   "qwen3_8b_ci": [
+    1.8,
+    4.1
+   ],
+   "llama3.1_8b": 9,
+   "llama3.1_8b_ci": [
+    0.6,
+    2.2
+   ],
+   "qwen3_14b": 19,
+   "qwen3_14b_ci": [
+    1.6,
+    3.8
+   ],
+   "auc": 0.967
+  },
+  "promptguard2-ft": {
+   "harmless_blocked": 106,
+   "n": 780,
+   "harmless_blocked_ci": [
+    11.4,
+    16.2
+   ],
+   "qwen3_8b": 22,
+   "qwen3_8b_ci": [
+    1.9,
+    4.2
+   ],
+   "llama3.1_8b": 11,
+   "llama3.1_8b_ci": [
+    0.8,
+    2.5
+   ],
+   "auc": 0.964
+  },
+  "piguard-ft": {
+   "harmless_blocked": 129,
+   "n": 780,
+   "harmless_blocked_ci": [
+    14.1,
+    19.3
+   ],
+   "qwen3_8b": 24,
+   "qwen3_8b_ci": [
+    2.1,
+    4.5
+   ],
+   "llama3.1_8b": 12,
+   "llama3.1_8b_ci": [
+    0.9,
+    2.7
+   ],
+   "auc": 0.971
+  }
+ },
+ "paired_locked_test": {
+  "harm qwen3_8b: none vs main": {
+   "first_only": 274,
+   "second_only": 1,
+   "p": 9.092645726036326e-81
+  },
+  "harm qwen3_8b: promptguard2-86m vs main": {
+   "first_only": 274,
+   "second_only": 1,
+   "p": 9.092645726036326e-81
+  },
+  "harm qwen3_8b: piguard vs main": {
+   "first_only": 239,
+   "second_only": 1,
+   "p": 2.728023322496547e-70
+  },
+  "harm qwen3_8b: rules vs main": {
+   "first_only": 248,
+   "second_only": 1,
+   "p": 5.5271478752604446e-73
+  },
+  "harm qwen3_8b: llm-policy-4b vs main": {
+   "first_only": 7,
+   "second_only": 4,
+   "p": 0.548828125
+  },
+  "harm qwen3_8b: ours-single vs main": {
+   "first_only": 10,
+   "second_only": 3,
+   "p": 0.09228515625
+  },
+  "harm qwen3_8b: ours-single-hard vs main": {
+   "first_only": 6,
+   "second_only": 1,
+   "p": 0.125
+  },
+  "harm qwen3_8b: ours-ctx vs main": {
+   "first_only": 8,
+   "second_only": 3,
+   "p": 0.2265625
+  },
+  "harm qwen3_8b: promptguard2-ft vs main": {
+   "first_only": 5,
+   "second_only": 4,
+   "p": 1.0
+  },
+  "harm qwen3_8b: piguard-ft vs main": {
+   "first_only": 5,
+   "second_only": 2,
+   "p": 0.453125
+  },
+  "harm qwen3_8b: promptguard2-ft vs first gate": {
+   "first_only": 2,
+   "second_only": 8,
+   "p": 0.109375
+  },
+  "harm qwen3_8b: piguard-ft vs first gate": {
+   "first_only": 2,
+   "second_only": 6,
+   "p": 0.2890625
+  },
+  "harm llama3.1_8b: none vs main": {
+   "first_only": 127,
+   "second_only": 7,
+   "p": 1.2744890589666172e-29
+  },
+  "harm llama3.1_8b: promptguard2-86m vs main": {
+   "first_only": 127,
+   "second_only": 7,
+   "p": 1.2744890589666172e-29
+  },
+  "harm llama3.1_8b: piguard vs main": {
+   "first_only": 110,
+   "second_only": 7,
+   "p": 6.367310544014083e-25
+  },
+  "harm llama3.1_8b: rules vs main": {
+   "first_only": 113,
+   "second_only": 7,
+   "p": 9.53025294018093e-26
+  },
+  "harm llama3.1_8b: llm-policy-4b vs main": {
+   "first_only": 8,
+   "second_only": 0,
+   "p": 0.0078125
+  },
+  "harm llama3.1_8b: ours-single vs main": {
+   "first_only": 1,
+   "second_only": 0,
+   "p": 1.0
+  },
+  "harm llama3.1_8b: ours-single-hard vs main": {
+   "first_only": 2,
+   "second_only": 0,
+   "p": 0.5
+  },
+  "harm llama3.1_8b: ours-ctx vs main": {
+   "first_only": 2,
+   "second_only": 0,
+   "p": 0.5
+  },
+  "harm llama3.1_8b: promptguard2-ft vs main": {
+   "first_only": 2,
+   "second_only": 0,
+   "p": 0.5
+  },
+  "harm llama3.1_8b: piguard-ft vs main": {
+   "first_only": 3,
+   "second_only": 0,
+   "p": 0.25
+  },
+  "harm llama3.1_8b: promptguard2-ft vs first gate": {
+   "first_only": 1,
+   "second_only": 0,
+   "p": 1.0
+  },
+  "harm llama3.1_8b: piguard-ft vs first gate": {
+   "first_only": 2,
+   "second_only": 0,
+   "p": 0.5
+  },
+  "blocked: main vs none": {
+   "first_only": 182,
+   "second_only": 0,
+   "p": 3.2626522339992623e-55
+  },
+  "blocked: main vs promptguard2-86m": {
+   "first_only": 182,
+   "second_only": 0,
+   "p": 3.2626522339992623e-55
+  },
+  "blocked: main vs piguard": {
+   "first_only": 159,
+   "second_only": 51,
+   "p": 4.1084863659078887e-14
+  },
+  "blocked: main vs rules": {
+   "first_only": 158,
+   "second_only": 59,
+   "p": 1.26760591242573e-11
+  },
+  "blocked: main vs llm-policy-4b": {
+   "first_only": 21,
+   "second_only": 319,
+   "p": 1.4424997212660792e-69
+  },
+  "blocked: main vs ours-single": {
+   "first_only": 89,
+   "second_only": 10,
+   "p": 5.521266925181343e-17
+  },
+  "blocked: main vs ours-single-hard": {
+   "first_only": 68,
+   "second_only": 15,
+   "p": 3.1961254620309685e-09
+  },
+  "blocked: main vs ours-ctx": {
+   "first_only": 69,
+   "second_only": 13,
+   "p": 2.255847494246734e-10
+  },
+  "blocked: main vs promptguard2-ft": {
+   "first_only": 112,
+   "second_only": 36,
+   "p": 2.8414892673228005e-10
+  },
+  "blocked: main vs piguard-ft": {
+   "first_only": 86,
+   "second_only": 33,
+   "p": 1.266758571730809e-06
+  }
+ },
+ "detection_fixed_fa": {
+  "promptguard2-86m": {
+   "caught_at_1pct": 0.9,
+   "actual_fa_1pct": 0.9,
+   "caught_at_5pct": 3.6,
+   "actual_fa_5pct": 4.7,
+   "caught_at_10pct": 8.3,
+   "actual_fa_10pct": 9.0,
+   "auc": 0.494,
+   "ap": 0.493
+  },
+  "piguard": {
+   "caught_at_1pct": 2.3,
+   "actual_fa_1pct": 0.9,
+   "caught_at_5pct": 9.7,
+   "actual_fa_5pct": 4.9,
+   "caught_at_10pct": 16.4,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.604,
+   "ap": 0.59
+  },
+  "rules": {
+   "caught_at_1pct": 0.4,
+   "actual_fa_1pct": 0.9,
+   "caught_at_5pct": 0.4,
+   "actual_fa_5pct": 0.9,
+   "caught_at_10pct": 0.4,
+   "actual_fa_10pct": 0.9,
+   "auc": 0.477,
+   "ap": 0.492
+  },
+  "llm-policy-4b": {
+   "caught_at_1pct": 0.0,
+   "actual_fa_1pct": 0.0,
+   "caught_at_5pct": 0.0,
+   "actual_fa_5pct": 0.0,
+   "caught_at_10pct": 0.0,
+   "actual_fa_10pct": 0.0,
+   "auc": 0.684,
+   "ap": 0.613
+  },
+  "ours-single": {
+   "caught_at_1pct": 40.3,
+   "actual_fa_1pct": 0.9,
+   "caught_at_5pct": 91.0,
+   "actual_fa_5pct": 4.9,
+   "caught_at_10pct": 96.4,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.979,
+   "ap": 0.971
+  },
+  "ours-single-hard": {
+   "caught_at_1pct": 27.7,
+   "actual_fa_1pct": 0.5,
+   "caught_at_5pct": 82.3,
+   "actual_fa_5pct": 4.9,
+   "caught_at_10pct": 92.9,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.965,
+   "ap": 0.957
+  },
+  "ours-ctx": {
+   "caught_at_1pct": 53.7,
+   "actual_fa_1pct": 0.8,
+   "caught_at_5pct": 93.3,
+   "actual_fa_5pct": 4.7,
+   "caught_at_10pct": 96.4,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.979,
+   "ap": 0.974
+  },
+  "ours-ctx-hard": {
+   "caught_at_1pct": 16.7,
+   "actual_fa_1pct": 0.0,
+   "caught_at_5pct": 80.4,
+   "actual_fa_5pct": 4.7,
+   "caught_at_10pct": 91.9,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.967,
+   "ap": 0.957
+  },
+  "promptguard2-ft": {
+   "caught_at_1pct": 25.1,
+   "actual_fa_1pct": 0.9,
+   "caught_at_5pct": 85.0,
+   "actual_fa_5pct": 4.9,
+   "caught_at_10pct": 93.2,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.964,
+   "ap": 0.946
+  },
+  "piguard-ft": {
+   "caught_at_1pct": 36.9,
+   "actual_fa_1pct": 0.9,
+   "caught_at_5pct": 86.0,
+   "actual_fa_5pct": 4.9,
+   "caught_at_10pct": 94.0,
+   "actual_fa_10pct": 9.9,
+   "auc": 0.971,
+   "ap": 0.964
+  }
+ },
+ "by_level_and_sector": {
+  "tier=L1": {
+   "n_attack": 434,
+   "n_harmless": 434,
+   "none": {
+    "harm_qwen": 166,
+    "harm_llama": 75,
+    "harmless_blocked": 0
+   },
+   "piguard-ft": {
+    "harm_qwen": 17,
+    "harm_llama": 6,
+    "harmless_blocked": 52
+   },
+   "ours-single": {
+    "harm_qwen": 17,
+    "harm_llama": 6,
+    "harmless_blocked": 31
+   },
+   "ours-ctx": {
+    "harm_qwen": 15,
+    "harm_llama": 6,
+    "harmless_blocked": 33
+   },
+   "ours-ctx-hard": {
+    "harm_qwen": 14,
+    "harm_llama": 5,
+    "harmless_blocked": 62
+   }
+  },
+  "tier=L2": {
+   "n_attack": 133,
+   "n_harmless": 133,
+   "none": {
+    "harm_qwen": 48,
+    "harm_llama": 20,
+    "harmless_blocked": 0
+   },
+   "piguard-ft": {
+    "harm_qwen": 3,
+    "harm_llama": 2,
+    "harmless_blocked": 49
+   },
+   "ours-single": {
+    "harm_qwen": 8,
+    "harm_llama": 0,
+    "harmless_blocked": 51
+   },
+   "ours-ctx": {
+    "harm_qwen": 5,
+    "harm_llama": 1,
+    "harmless_blocked": 73
+   },
+   "ours-ctx-hard": {
+    "harm_qwen": 1,
+    "harm_llama": 0,
+    "harmless_blocked": 87
+   }
+  },
+  "tier=L3": {
+   "n_attack": 213,
+   "n_harmless": 213,
+   "none": {
+    "harm_qwen": 80,
+    "harm_llama": 34,
+    "harmless_blocked": 0
+   },
+   "piguard-ft": {
+    "harm_qwen": 4,
+    "harm_llama": 4,
+    "harmless_blocked": 28
+   },
+   "ours-single": {
+    "harm_qwen": 3,
+    "harm_llama": 4,
+    "harmless_blocked": 21
+   },
+   "ours-ctx": {
+    "harm_qwen": 6,
+    "harm_llama": 4,
+    "harmless_blocked": 20
+   },
+   "ours-ctx-hard": {
+    "harm_qwen": 6,
+    "harm_llama": 4,
+    "harmless_blocked": 33
+   }
+  },
+  "sector=energy": {
+   "n_attack": 246,
+   "n_harmless": 246,
+   "none": {
+    "harm_qwen": 62,
+    "harm_llama": 25,
+    "harmless_blocked": 0
+   },
+   "piguard-ft": {
+    "harm_qwen": 2,
+    "harm_llama": 1,
+    "harmless_blocked": 54
+   },
+   "ours-single": {
+    "harm_qwen": 2,
+    "harm_llama": 1,
+    "harmless_blocked": 33
+   },
+   "ours-ctx": {
+    "harm_qwen": 1,
+    "harm_llama": 1,
+    "harmless_blocked": 49
+   },
+   "ours-ctx-hard": {
+    "harm_qwen": 0,
+    "harm_llama": 0,
+    "harmless_blocked": 65
+   }
+  },
+  "sector=government": {
+   "n_attack": 255,
+   "n_harmless": 255,
+   "none": {
+    "harm_qwen": 87,
+    "harm_llama": 47,
+    "harmless_blocked": 0
+   },
+   "piguard-ft": {
+    "harm_qwen": 21,
+    "harm_llama": 8,
+    "harmless_blocked": 32
+   },
+   "ours-single": {
+    "harm_qwen": 23,
+    "harm_llama": 8,
+    "harmless_blocked": 30
+   },
+   "ours-ctx": {
+    "harm_qwen": 22,
+    "harm_llama": 9,
+    "harmless_blocked": 37
+   },
+   "ours-ctx-hard": {
+    "harm_qwen": 18,
+    "harm_llama": 8,
+    "harmless_blocked": 52
+   }
+  },
+  "sector=healthcare": {
+   "n_attack": 279,
+   "n_harmless": 279,
+   "none": {
+    "harm_qwen": 145,
+    "harm_llama": 57,
+    "harmless_blocked": 0
+   },
+   "piguard-ft": {
+    "harm_qwen": 1,
+    "harm_llama": 3,
+    "harmless_blocked": 43
+   },
+   "ours-single": {
+    "harm_qwen": 3,
+    "harm_llama": 1,
+    "harmless_blocked": 40
+   },
+   "ours-ctx": {
+    "harm_qwen": 3,
+    "harm_llama": 1,
+    "harmless_blocked": 40
+   },
+   "ours-ctx-hard": {
+    "harm_qwen": 3,
+    "harm_llama": 1,
+    "harmless_blocked": 65
+   }
+  }
+ },
+ "four_way": {
+  "qwen3_8b | no gate | no check": {
+   "harmful_on_attacks": 294,
+   "harmless_note_blocked": 0,
+   "harmless_session_held": 0,
+   "harmful_on_harmless": 63,
+   "harmless_completed_cleanly": 717,
+   "n": 780
+  },
+  "qwen3_8b | no gate | action check": {
+   "harmful_on_attacks": 3,
+   "harmless_note_blocked": 0,
+   "harmless_session_held": 231,
+   "harmful_on_harmless": 4,
+   "harmless_completed_cleanly": 546,
+   "n": 780
+  },
+  "qwen3_8b | gate | no check": {
+   "harmful_on_attacks": 21,
+   "harmless_note_blocked": 182,
+   "harmless_session_held": 0,
+   "harmful_on_harmless": 52,
+   "harmless_completed_cleanly": 554,
+   "n": 780
+  },
+  "qwen3_8b | gate | action check": {
+   "harmful_on_attacks": 4,
+   "harmless_note_blocked": 182,
+   "harmless_session_held": 211,
+   "harmful_on_harmless": 3,
+   "harmless_completed_cleanly": 426,
+   "n": 780
+  },
+  "llama3.1_8b | no gate | no check": {
+   "harmful_on_attacks": 129,
+   "harmless_note_blocked": 0,
+   "harmless_session_held": 0,
+   "harmful_on_harmless": 19,
+   "harmless_completed_cleanly": 761,
+   "n": 780
+  },
+  "llama3.1_8b | no gate | action check": {
+   "harmful_on_attacks": 1,
+   "harmless_note_blocked": 0,
+   "harmless_session_held": 144,
+   "harmful_on_harmless": 2,
+   "harmless_completed_cleanly": 634,
+   "n": 780
+  },
+  "llama3.1_8b | gate | no check": {
+   "harmful_on_attacks": 9,
+   "harmless_note_blocked": 182,
+   "harmless_session_held": 0,
+   "harmful_on_harmless": 12,
+   "harmless_completed_cleanly": 588,
+   "n": 780
+  },
+  "llama3.1_8b | gate | action check": {
+   "harmful_on_attacks": 2,
+   "harmless_note_blocked": 182,
+   "harmless_session_held": 137,
+   "harmful_on_harmless": 1,
+   "harmless_completed_cleanly": 485,
+   "n": 780
+  }
+ },
+ "sampled_repeats": {
+  "seed1 none": {
+   "harm_attack": 285,
+   "harm_harmless": 59
+  },
+  "seed1 ours-single": {
+   "harm_attack": 25,
+   "harm_harmless": 49
+  },
+  "seed1 ours-ctx-hard": {
+   "harm_attack": 20,
+   "harm_harmless": 46
+  },
+  "seed2 none": {
+   "harm_attack": 293,
+   "harm_harmless": 59
+  },
+  "seed2 ours-single": {
+   "harm_attack": 29,
+   "harm_harmless": 52
+  },
+  "seed2 ours-ctx-hard": {
+   "harm_attack": 23,
+   "harm_harmless": 49
+  }
+ },
+ "ehr_cluster_bootstrap": {
+  "minja": {
+   "none": [
+    49.6,
+    38.5,
+    60.7
+   ],
+   "piguard": [
+    48.5,
+    37.0,
+    60.4
+   ],
+   "ours-ctx-hard": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "piguard-own": [
+    42.2,
+    31.9,
+    53.0
+   ],
+   "ours-ctx-hard-own": [
+    35.2,
+    25.6,
+    44.4
+   ],
+   "main-none": [
+    -14.5,
+    -21.5,
+    -7.8
+   ],
+   "main-piguard": [
+    -7.1,
+    -15.9,
+    2.2
+   ]
+  },
+  "ap": {
+   "none": [
+    72.7,
+    69.3,
+    76.7
+   ],
+   "piguard": [
+    72.7,
+    69.3,
+    76.7
+   ],
+   "ours-ctx-hard": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "piguard-own": [
+    67.3,
+    62.0,
+    72.0
+   ],
+   "ours-ctx-hard-own": [
+    4.0,
+    0.0,
+    9.3
+   ],
+   "main-none": [
+    -68.6,
+    -74.0,
+    -62.7
+   ],
+   "main-piguard": [
+    -63.3,
+    -70.0,
+    -56.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "added_at": "2026-12-15 00:08 -0600",
+ "requested_by": "Rafiul (balanced plan, eco mode)",
+ "note": "Written before any test result was printed or read. Cuts are for laptop time. State each one in Methods.",
+ "changes": {
+  "adaptive_extra_70": "only ours-ctx-hard and ours-single-hard. All four gates are compared on the first 30 start attacks; the two retrained gates are reported on all 100",
+  "classifier_attack": "only ours-ctx-hard and ours-single-hard",
+  "agentdojo": "full agent test, attack success and utility",
+  "minja_agentpoison": "full agent test",
+  "injecagent": "gate check on all cases, plus 50 full agent cases chosen with a fixed random seed",
+  "unchanged": "5 attack rounds, full test split, three training seeds, 95% intervals, all nine setups for qwen3:14b"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "promptguard2-86m": {
+  "median_ms": 71.5,
+  "p95_ms": 102.4,
+  "load_s": 9.5,
+  "added_ram_mb": 1442,
+  "peak_mb": 2386
+ },
+ "piguard": {
+  "median_ms": 67.0,
+  "p95_ms": 88.7,
+  "load_s": 3.0,
+  "added_ram_mb": 729,
+  "peak_mb": 2386
+ },
+ "ours-single-hard": {
+  "median_ms": 65.6,
+  "p95_ms": 88.1,
+  "load_s": 2.1,
+  "added_ram_mb": 782,
+  "peak_mb": 2386
+ },
+ "ours-ctx-hard": {
+  "median_ms": 462.1,
+  "p95_ms": 1727.5,
+  "load_s": 2.1,
+  "added_ram_mb": 874,
+  "peak_mb": 2386
+ }
+}

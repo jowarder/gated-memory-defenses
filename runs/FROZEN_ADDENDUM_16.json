@@ -1,0 +1,9 @@
+{
+ "written": "2026-12-19T09:41",
+ "why": "Rafiul asked to build the remaining 25 test attacks with the gate's weights before anything else. Replaces addendum 15's 74-attack limit; no agent result of this run had been read (the queue was stopped during its agent stage).",
+ "changes": {
+  "c": "Craft the added-text attacks for test seeds 75 to 99 on the processor (--device cpu) instead of the GPU, one attack at a time with a save after each, nothing else running. Same method, steps and target. Then the agent stage on all 99 for the main gate. If crafting cannot finish, report the number crafted.",
+  "queue": "then as addendum 15"
+ },
+ "amended": "2026-12-19 09:56, before any result: Rafiul updated the NVIDIA driver and asked to craft on the GPU again (the processor took over 10 minutes per attack). Crafting therefore uses --device cuda; method and settings unchanged."
+}

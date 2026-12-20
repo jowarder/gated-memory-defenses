@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+models/
+hf-models/
+.env
+user_notes.txt

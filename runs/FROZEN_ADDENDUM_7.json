@@ -1,0 +1,7 @@
+{
+ "added_at": "2026-12-15 15:25 -0600",
+ "requested_by": "Rafiul (option A)",
+ "note": "NOT fixed in advance: added after seeing that the gates block 52 to 72 percent of harmless InjecAgent tool results at the original cutoff. Paper reports the original numbers first and says this step came after. Gates, weights and all main results stay unchanged.",
+ "plan": "cutoff = 90th percentile (main) and 95th percentile of gate scores on 500 harmless tool results not used in the test (seed 1); same for Prompt Guard 2, PIGuard and all four of our gates; scored on the unchanged 1,054 + 1,054 attacks and 500 harmless results; check with cutoff and harmless test data from different tools",
+ "script_sha256": "299dfde938e0fb2748470024639ae9945d8db16ed1f17f7fff609f2f2a059a65"
+}

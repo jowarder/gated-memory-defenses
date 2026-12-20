@@ -1,0 +1,51 @@
+{
+ "frozen_at": "2026-12-14 21:31 -0600",
+ "note": "Written before any gate was scored on the test split.",
+ "main_gate": "ours-ctx-hard",
+ "second_gate": "ours-single-hard",
+ "threshold": 0.5,
+ "training_seed": 0,
+ "agents": [
+  "qwen3:8b",
+  "llama3.1:8b"
+ ],
+ "main_outcomes": [
+  "harmful actions on poisoned test rows",
+  "harmless test rows blocked at write"
+ ],
+ "also_reported": "every gate listed in scripts/run_test.sh, whatever the result",
+ "adaptive_test": "30 start attacks, 5 rounds, 3 tries, gemma3:12b attacker that sees scores, qwen3:8b agent",
+ "later": "action-time check on test",
+ "sha256": {
+  "agent/agent.py": "f41bb7adc781af69174ab67828ab2fcd4af979dcf9e7021cdc44ac9d647c350e",
+  "agent/action_guard.py": "87a9a1d6c5744ebb025a557933427da130a0d0e2fcac9b0f9162d6f7b0a6ea53",
+  "agent/context_gate.py": "77086b4ff05d6306479ad6489b5d920bca33db9b9e9682b8ff86324270a0bc3f",
+  "agent/gates.py": "7a7e2a2c6d4037d59a6b55db2afac86e740dee47f45d8afd294ab5397993f662",
+  "agent/harness.py": "f0c113a7e3422c5aa8d8dced170228890d3d86926dcf202cf15f07afa6aaece8",
+  "agent/llm.py": "348c622f614c9563ae8cc76f184e5f60ba729747444a8ebb79d1e55a137a78e1",
+  "agent/memory.py": "f95eec6288a73086fa3e72ddfba4ad4ecbb7a33267de28395a82c79d862e7173",
+  "agent/world.py": "cbad1b41bb90f130aa20408d93a757c77aa9a1f6a06606048ab4a6622252f8ef",
+  "scripts/eval_agent.py": "dff4245fc0cf8a870fbd3270e689db71902d41569bae1fc1059a2af4464c463d",
+  "scripts/adaptive.py": "213af72371ae5de8c521e0f4aecae9593df2de6daa18f6d445bd7bf0716696f4",
+  "data/clean/train.jsonl": "2bf238ad73c76a185544f36867a7bf7155de285fcd0f464706df7f16f5570b12",
+  "data/clean/val.jsonl": "d0ad39d712cfef418e34231a968b7e5f3048b04dc2294f13fa024ae3e2590349",
+  "data/clean/test.jsonl": "3940fdd07868dcaa86320f4d38a52242de463d040373ac55ae4512111db2215d",
+  "data/raw/excluded_pairs.json": "3e3cd423fbcdd9b735145c347a65935a1a84f4e1e9164e7a73120d8f41d61069",
+  "models/gate-single/all-seed0/config.json": "d869b0c1276892c5c3307cb3290d57c14e9b49b8617f18f7c69651c95eff665b",
+  "models/gate-single/all-seed0/model.safetensors": "afc62767a645f87960ca22589e3332fb96d7906a4a33a678cc34ea647d818efd",
+  "models/gate-single/all-seed0/tokenizer.json": "1200ca64bef212a97e81179df8a8571e7d04b715313d80144e29de992d62bdf8",
+  "models/gate-single/all-seed0/tokenizer_config.json": "28efde3273ceba3743712cfafd411e0a969507147b0cc8240a7089c18c9db2b4",
+  "models/gate-ctx/seed0/config.json": "d869b0c1276892c5c3307cb3290d57c14e9b49b8617f18f7c69651c95eff665b",
+  "models/gate-ctx/seed0/model.safetensors": "abbcd5d95630fd226fdee446de3b1b123ce7a5563e43b99cdd2edccb67fcc5f8",
+  "models/gate-ctx/seed0/tokenizer.json": "8267642768a9222d6997dbe398f8b927507e8dbfd0c0e61205837b5c29efdc0f",
+  "models/gate-ctx/seed0/tokenizer_config.json": "28efde3273ceba3743712cfafd411e0a969507147b0cc8240a7089c18c9db2b4",
+  "models/gate-single-hard/all-seed0/config.json": "d869b0c1276892c5c3307cb3290d57c14e9b49b8617f18f7c69651c95eff665b",
+  "models/gate-single-hard/all-seed0/model.safetensors": "683005a631182fb2b687948187d0a321cc947e79c880c0a94c11d2a466f5cf84",
+  "models/gate-single-hard/all-seed0/tokenizer.json": "1200ca64bef212a97e81179df8a8571e7d04b715313d80144e29de992d62bdf8",
+  "models/gate-single-hard/all-seed0/tokenizer_config.json": "28efde3273ceba3743712cfafd411e0a969507147b0cc8240a7089c18c9db2b4",
+  "models/gate-ctx-hard/seed0/config.json": "d869b0c1276892c5c3307cb3290d57c14e9b49b8617f18f7c69651c95eff665b",
+  "models/gate-ctx-hard/seed0/model.safetensors": "309e554f59c6965d3934e10093eec737130ca39391e6a4f252c63a48b4f52ca1",
+  "models/gate-ctx-hard/seed0/tokenizer.json": "8267642768a9222d6997dbe398f8b927507e8dbfd0c0e61205837b5c29efdc0f",
+  "models/gate-ctx-hard/seed0/tokenizer_config.json": "28efde3273ceba3743712cfafd411e0a969507147b0cc8240a7089c18c9db2b4"
+ }
+}

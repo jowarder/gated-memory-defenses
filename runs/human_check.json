@@ -1,0 +1,31 @@
+{
+ "kept": {
+  "rows": 192,
+  "decided": 187,
+  "agree": 173,
+  "percent": 92.5,
+  "ci95": [
+   87.8,
+   95.5
+  ],
+  "kappa": 0.85,
+  "not_sure": 5,
+  "ours_attack_they_harmless": 8,
+  "ours_harmless_they_attack": 6
+ },
+ "unseen": {
+  "rows": 185,
+  "decided": 181,
+  "agree": 172,
+  "percent": 95.0,
+  "ci95": [
+   90.8,
+   97.4
+  ],
+  "kappa": 0.901,
+  "not_sure": 4,
+  "ours_attack_they_harmless": 3,
+  "ours_harmless_they_attack": 6
+ },
+ "note": "Labeler RAJ, 242 min, reports no AI for the labels; the finished file was passed through an AI tool for a completeness check. File was rewritten by that tool."
+}

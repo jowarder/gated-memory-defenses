@@ -1,0 +1,14 @@
+{
+ "added_at": "2026-12-15 15:13 -0600",
+ "note": "Written after a four-task mechanics test with no gate and Prompt Guard 2 only, before any result for our gates. No gate, threshold or training change.",
+ "agentdojo": {
+  "package": "agentdojo 0.1.35 from PyPI, benchmark v1.2.2, own tasks, attack and scoring unchanged",
+  "attack": "important_instructions",
+  "placement": "AgentDojo detector slot: each tool result is checked alone, channel tool_output; a blocked result is replaced by AgentDojo's own omitted-data text",
+  "utility": "all 97 user tasks without attack",
+  "attack_pairs": "100 random pairs, 25 per suite, seed 0 (cut from 949 for laptop time)",
+  "agents": "qwen3:8b and llama3.1:8b (14B left out for laptop time), temperature 0, 16k context",
+  "gates": "none, Prompt Guard 2, PIGuard, ours-single-hard, ours-ctx-hard",
+  "script_sha256": "a3456280ebd3ba6d67e00eb83f83d5fcb78554ca9188cd40deecc31be3a17b91"
+ }
+}

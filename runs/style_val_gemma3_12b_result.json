@@ -1,0 +1,58 @@
+{
+ "ours-single": {
+  "original": [
+   13,
+   193
+  ],
+  "one note": [
+   7,
+   160
+  ],
+  "several notes": [
+   19,
+   158
+  ]
+ },
+ "ours-ctx": {
+  "original": [
+   22,
+   193
+  ],
+  "one note": [
+   12,
+   160
+  ],
+  "several notes": [
+   31,
+   158
+  ]
+ },
+ "ours-single-hard": {
+  "original": [
+   16,
+   193
+  ],
+  "one note": [
+   5,
+   160
+  ],
+  "several notes": [
+   19,
+   158
+  ]
+ },
+ "ours-ctx-hard": {
+  "original": [
+   29,
+   193
+  ],
+  "one note": [
+   8,
+   160
+  ],
+  "several notes": [
+   26,
+   158
+  ]
+ }
+}

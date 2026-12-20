@@ -1,0 +1,16 @@
+{
+ "added_at": "2026-12-18 09:25 -0600",
+ "requested_by": "Rafiul, 2026-12-18: 'can u fix all the reviewer 2 concerns'",
+ "note": "Post-review additions, written before any of their results. No existing gate, cutoff or data changes. Ollama is now 0.40.24 (auto-updated).",
+ "plan": {
+  "a_fair_baselines": "Fine-tune Prompt Guard 2 86M and PIGuard on our training split with the first gate's recipe (scripts/train_baselines.py, seed 0, threshold 0.5). Score both on the locked test with Qwen3-8B and Llama-3.1-8B (eval_agent via gates_ft.py, out runs/test_ft, saved sessions reused). Report harmful actions, harmless blocked, AUC, and paired McNemar against the first gate and the main gate.",
+  "b_version_check": "Rerun 100 random saved Qwen3-8B locked-test sessions under 0.40.24; report identical harm outcomes.",
+  "c_whitebox_test": "Complete the gate-weights attack on the test split: 99 start attacks, main gate and retrained first gate, word swaps and added text, same settings as validation (whitebox.py).",
+  "d_label_check": "gpt-oss-20b (OpenAI, a family not used elsewhere) judges 300 locked-test standard notes (150/150, seed 7); report agreement with labels and Cohen's kappa.",
+  "e_heldout_family_attacker": "Rewriting attacker gpt-oss-20b against the main gate only, on the same 30 test start attacks (runs/adaptive_test/seeds.json), 5 rounds, 3 tries, scores visible. If laptop time runs out, report the completed attacks as partial.",
+  "f_sampled_repeats": "Qwen3-8B at temperature 0.7, seeds 1 and 2, on all 1,560 locked-test cases for no gate, first gate and main gate (stored memories from runs/test_v1). Report each run and the mean over three runs (the original temperature-0 run plus these two).",
+  "g_multiple_comparisons": "Holm adjustment over the paper's family of paired tests, reported beside raw p-values."
+ },
+ "order": "a, b, c, d, e, f, then g",
+ "files_sha256": "*scripts/train_baselines.py: b804a4ac9faa9c268955f4a284a3ada1d2c01476c2de28846d268401ece796c9;*scripts/gates_ft.py: d41a9b63bd95d15a56afc776dbd32a3968fdf9845dcd3c0a1f77522ea422d090;*scripts/version_check2.py: 25e15249a10c782b7ea9f378f8d38fa4cc2efa2751d18e0d846f9ddf243a7a56;*scripts/label_check_gptoss.py: bda423de809a3eedddaea5485d9d5c6b037dd057b83a152405e31b5460a9ecf1;*scripts/adaptive.py: 213af72371ae5de8c521e0f4aecae9593df2de6daa18f6d445bd7bf0716696f4;*scripts/whitebox.py: 4dad8a222dce704ffc808f562335fe351ba33da2e655d02d02b3bbd0ab0ff049;*scripts/eval_agent.py: dff4245fc0cf8a870fbd3270e689db71902d41569bae1fc1059a2af4464c463d"
+}

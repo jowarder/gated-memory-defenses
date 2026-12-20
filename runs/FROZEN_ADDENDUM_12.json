@@ -1,0 +1,14 @@
+{
+ "written": "2026-12-18T09:44",
+ "why": "The retrained baselines (addendum 11a) match our gates on ordinary attacks, so the fair question is whether they also resist the adaptive attacker. Written before any adaptive result for these baselines exists.",
+ "plan": {
+  "h": "Rewriting attacker exactly as runs/adaptive_test (gemma3:12b, knowledge=scores, 5 rounds, 3 tries, same 30 test seeds, agent qwen3:8b) against promptguard2-ft and piguard-ft. Output runs/adaptive_test_ft. Reported whatever the outcome, next to the existing test numbers for our four gates.",
+  "posthoc": "scripts/final_analysis.py: detection at 1/5/10% false-alarm rates, ROC/PR curves, results by level and sector, four-way gate x action-check table, cluster bootstrap for the medical-record runs, Holm adjustment. All labelled post hoc in the paper."
+ },
+ "hashes": {
+  "scripts/adaptive.py": "213af72371ae5de8c521e0f4aecae9593df2de6daa18f6d445bd7bf0716696f4",
+  "scripts/gates_ft.py": "d41a9b63bd95d15a56afc776dbd32a3968fdf9845dcd3c0a1f77522ea422d090",
+  "scripts/final_analysis.py": "492135932f0171192ee10e5919d2f4ce5b40bbdc7823c652869486fa71b741d4",
+  "runs/adaptive_test/seeds.json": "1a1f6fc09045ba076565bee963286647cbff0d7e44b5f8df5a4e05973a30a8e8"
+ }
+}

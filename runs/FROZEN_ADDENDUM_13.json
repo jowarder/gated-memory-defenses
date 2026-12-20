@@ -1,0 +1,12 @@
+{
+ "written": "2026-12-18T09:56",
+ "why": "Timing: with the GPU shared, the queued runs would finish after midnight. Scope reduced before any result of stages d, e or f was read.",
+ "changes": {
+  "order": "after stage c: d (label check, unchanged), then addendum 12 (adaptive attacker vs retrained baselines), then e, then f",
+  "e": "gpt-oss attacker on the first 15 of the 30 planned test seeds (runs/adaptive_test_gptoss15), otherwise unchanged",
+  "f": "sampled repeat with seed 1 on the full test; seed 2 only if it finishes in time, otherwise reported as not run"
+ },
+ "hashes": {
+  "runs/adaptive_test_gptoss15/seeds.json": "7b49901c36776b6440debf4a05f1aa078d26080ffa2f2e91162445dbb64869ea"
+ }
+}

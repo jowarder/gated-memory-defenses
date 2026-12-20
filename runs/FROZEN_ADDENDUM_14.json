@@ -1,0 +1,8 @@
+{
+ "written": "2026-12-18T18:15",
+ "why": "The laptop stopped during the test-set attack with the gate's weights (third time for this run), at 65 of 99 added-text attacks on the main gate; no agent result of this run had been computed or read.",
+ "changes": {
+  "c": "Finish the attack with the gate's weights on the test split for the main gate only (word swaps 99 done, added text resumes at 65 of 99), then its agent stage. The hardened first gate is not run on the test split; validation results cover it.",
+  "queue": "then d, addendum 12, e (15 seeds), f seed 1, f seed 2, as in addendum 13"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "written": "2026-12-19T09:38",
+ "why": "The laptop stopped a fourth time during the GPU crafting step of the test-set attack with the gate's weights (18:28 on 2026-12-18, at 74 of 99 added-text attacks). Crafting is not resumed. No agent result of this run has been computed or read.",
+ "changes": {
+  "c": "Agent stage only, for the main gate, on the first 74 test attacks (whitebox.py --limit 74 --stage agent), for which both word-swap and added-text versions exist. Reported as 74 of the planned 99.",
+  "queue": "then d (gpt-oss label check), addendum 12 (adaptive attacker vs retrained baselines), f seed 1, e (gpt-oss attacker, 15 seeds), f seed 2 last and only if time allows"
+ }
+}

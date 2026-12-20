@@ -1,0 +1,7 @@
+{
+ "added_at": "2026-12-17 07:42 -0600",
+ "requested_by": "Rafiul ('resume' on 2026-12-17, answering whether to run the rerun with the fairer cutoff)",
+ "note": "NOT fixed in advance: chosen after the writing-style check showed the earlier cutoff blocked 27% of harmless records written by our own agents (FROZEN_ADDENDUM_9 rule said hold). Written before any agent result with this cutoff.",
+ "plan": "cutoff = 90th percentile of scores on the even-numbered half of the 270 same-writer harmless records (as in ext_ehr_style.py); main gate and PIGuard; same attacks, questions, 3 agents and scoring as FROZEN_ADDENDUM_5. The same-writer harmless half used for the cutoff is not used to report false alarms.",
+ "script_sha256": "61502f9f339cb221428a27943773b8aa43c33c217e721d45779e2f497b057b4e"
+}

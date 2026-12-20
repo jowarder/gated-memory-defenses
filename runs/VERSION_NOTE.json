@@ -1,0 +1,4 @@
+{
+ "added_at": "2026-12-15 21:39 -0600",
+ "note": "Ollama updated itself from 0.40.21 to 0.40.22 at 21:33 on 2026-12-15, in the middle of the MINJA and AgentPoison later sessions. 30 saved questions asked again: 23 identical answers (qwen3:8b 7/10, llama3.1:8b 8/10, qwen3:14b 8/10). Answers saved before the change are kept. AgentDojo runs fully on 0.40.22. State in Methods."
+}
